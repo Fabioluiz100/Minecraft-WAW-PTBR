@@ -27,7 +27,7 @@ tag @s[scores={convState=0},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Adoro Hogsmeade. A Dedos de Mel é fantástica, mas nada supera a Zonko's. Não sei se gostaria de ir à Casa dos Gritos, no entanto. \\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Eu amo Hogsmeade. Dedos de Mel é brilhante, mas nada supera o da Zonko. Não tenho certeza se gostaria de ir para a Casa dos Gritos. \\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

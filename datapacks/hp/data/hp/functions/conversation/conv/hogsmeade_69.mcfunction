@@ -27,7 +27,7 @@ tag @s[scores={convState=0},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Vou comprar um taco novo de batedor. Ele serve para mais coisas além de balaços, sabia? Talvez eu precise dele para acertar um Sonserino. \\n\\n\\n\\n\"}"}	
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Estou ganhando um novo taco de batedor. É útil para mais do que apenas balaços, você sabe. Talvez eu só precise disso para bater em um sonserino. \\n\\n\\n\\n\"}"}	
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

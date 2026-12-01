@@ -27,7 +27,7 @@ tag @s[scores={convState=0},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Sei que muitos desses livros são antigos e os pergaminhos estão em frangalhos, mas é aqui que encontro as melhores pesquisas para a aula de História da Magia. \\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Eu sei que muitos desses livros são antigos e os pergaminhos estão esfarrapados, mas é aqui que encontro as melhores pesquisas para a aula de História da Magia. \\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

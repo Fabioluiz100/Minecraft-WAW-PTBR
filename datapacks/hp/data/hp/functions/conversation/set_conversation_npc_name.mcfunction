@@ -1,7 +1,7 @@
-execute as @s[scores={conv=0,playerID=1}] run bossbar set minecraft:player1info name {"text":"Rubeus Hagrid","bold":true,"color":"gold"}
-execute as @s[scores={conv=0,playerID=2}] run bossbar set minecraft:player2info name {"text":"Rubeus Hagrid","bold":true,"color":"gold"}
-execute as @s[scores={conv=0,playerID=3}] run bossbar set minecraft:player3info name {"text":"Rubeus Hagrid","bold":true,"color":"gold"}
-execute as @s[scores={conv=0,playerID=4}] run bossbar set minecraft:player4info name {"text":"Rubeus Hagrid","bold":true,"color":"gold"}
+execute as @s[scores={conv=0,playerID=1}] run bossbar set minecraft:player1info name {"text":"Rúbeo Hagrid","bold":true,"color":"gold"}
+execute as @s[scores={conv=0,playerID=2}] run bossbar set minecraft:player2info name {"text":"Rúbeo Hagrid","bold":true,"color":"gold"}
+execute as @s[scores={conv=0,playerID=3}] run bossbar set minecraft:player3info name {"text":"Rúbeo Hagrid","bold":true,"color":"gold"}
+execute as @s[scores={conv=0,playerID=4}] run bossbar set minecraft:player4info name {"text":"Rúbeo Hagrid","bold":true,"color":"gold"}
 execute as @s[scores={conv=1,playerID=1}] run bossbar set minecraft:player1info name {"text":"Severus Snape","bold":true,"color":"gold"}
 execute as @s[scores={conv=1,playerID=2}] run bossbar set minecraft:player2info name {"text":"Severus Snape","bold":true,"color":"gold"}
 execute as @s[scores={conv=1,playerID=3}] run bossbar set minecraft:player3info name {"text":"Severus Snape","bold":true,"color":"gold"}
@@ -14,22 +14,22 @@ execute as @s[scores={conv=3,playerID=1}] run bossbar set minecraft:player1info 
 execute as @s[scores={conv=3,playerID=2}] run bossbar set minecraft:player2info name {"text":"Minerva McGonagall","bold":true,"color":"gold"}
 execute as @s[scores={conv=3,playerID=3}] run bossbar set minecraft:player3info name {"text":"Minerva McGonagall","bold":true,"color":"gold"}
 execute as @s[scores={conv=3,playerID=4}] run bossbar set minecraft:player4info name {"text":"Minerva McGonagall","bold":true,"color":"gold"}
-execute as @s[scores={conv=4,playerID=1}] run bossbar set minecraft:player1info name {"text":"Remus Lupin","bold":true,"color":"gold"}
-execute as @s[scores={conv=4,playerID=2}] run bossbar set minecraft:player2info name {"text":"Remus Lupin","bold":true,"color":"gold"}
-execute as @s[scores={conv=4,playerID=3}] run bossbar set minecraft:player3info name {"text":"Remus Lupin","bold":true,"color":"gold"}
-execute as @s[scores={conv=4,playerID=4}] run bossbar set minecraft:player4info name {"text":"Remus Lupin","bold":true,"color":"gold"}
-execute as @s[scores={conv=5,playerID=1}] run bossbar set minecraft:player1info name {"text":"Argus Filch","bold":true,"color":"gold"}
-execute as @s[scores={conv=5,playerID=2}] run bossbar set minecraft:player2info name {"text":"Argus Filch","bold":true,"color":"gold"}
-execute as @s[scores={conv=5,playerID=3}] run bossbar set minecraft:player3info name {"text":"Argus Filch","bold":true,"color":"gold"}
-execute as @s[scores={conv=5,playerID=4}] run bossbar set minecraft:player4info name {"text":"Argus Filch","bold":true,"color":"gold"}
-execute as @s[scores={conv=6,playerID=1}] run bossbar set minecraft:player1info name {"text":"Filius Flitwick","bold":true,"color":"gold"}
-execute as @s[scores={conv=6,playerID=2}] run bossbar set minecraft:player2info name {"text":"Filius Flitwick","bold":true,"color":"gold"}
-execute as @s[scores={conv=6,playerID=3}] run bossbar set minecraft:player3info name {"text":"Filius Flitwick","bold":true,"color":"gold"}
-execute as @s[scores={conv=6,playerID=4}] run bossbar set minecraft:player4info name {"text":"Filius Flitwick","bold":true,"color":"gold"}
-execute as @s[scores={conv=7,playerID=1}] run bossbar set minecraft:player1info name {"text":"Sybill Trelawney","bold":true,"color":"gold"}
-execute as @s[scores={conv=7,playerID=2}] run bossbar set minecraft:player2info name {"text":"Sybill Trelawney","bold":true,"color":"gold"}
-execute as @s[scores={conv=7,playerID=3}] run bossbar set minecraft:player3info name {"text":"Sybill Trelawney","bold":true,"color":"gold"}
-execute as @s[scores={conv=7,playerID=4}] run bossbar set minecraft:player4info name {"text":"Sybill Trelawney","bold":true,"color":"gold"}
+execute as @s[scores={conv=4,playerID=1}] run bossbar set minecraft:player1info name {"text":"Remo Lupin","bold":true,"color":"gold"}
+execute as @s[scores={conv=4,playerID=2}] run bossbar set minecraft:player2info name {"text":"Remo Lupin","bold":true,"color":"gold"}
+execute as @s[scores={conv=4,playerID=3}] run bossbar set minecraft:player3info name {"text":"Remo Lupin","bold":true,"color":"gold"}
+execute as @s[scores={conv=4,playerID=4}] run bossbar set minecraft:player4info name {"text":"Remo Lupin","bold":true,"color":"gold"}
+execute as @s[scores={conv=5,playerID=1}] run bossbar set minecraft:player1info name {"text":"Argo Filch","bold":true,"color":"gold"}
+execute as @s[scores={conv=5,playerID=2}] run bossbar set minecraft:player2info name {"text":"Argo Filch","bold":true,"color":"gold"}
+execute as @s[scores={conv=5,playerID=3}] run bossbar set minecraft:player3info name {"text":"Argo Filch","bold":true,"color":"gold"}
+execute as @s[scores={conv=5,playerID=4}] run bossbar set minecraft:player4info name {"text":"Argo Filch","bold":true,"color":"gold"}
+execute as @s[scores={conv=6,playerID=1}] run bossbar set minecraft:player1info name {"text":"Filio Flitwick","bold":true,"color":"gold"}
+execute as @s[scores={conv=6,playerID=2}] run bossbar set minecraft:player2info name {"text":"Filio Flitwick","bold":true,"color":"gold"}
+execute as @s[scores={conv=6,playerID=3}] run bossbar set minecraft:player3info name {"text":"Filio Flitwick","bold":true,"color":"gold"}
+execute as @s[scores={conv=6,playerID=4}] run bossbar set minecraft:player4info name {"text":"Filio Flitwick","bold":true,"color":"gold"}
+execute as @s[scores={conv=7,playerID=1}] run bossbar set minecraft:player1info name {"text":"Sibila Trelawney","bold":true,"color":"gold"}
+execute as @s[scores={conv=7,playerID=2}] run bossbar set minecraft:player2info name {"text":"Sibila Trelawney","bold":true,"color":"gold"}
+execute as @s[scores={conv=7,playerID=3}] run bossbar set minecraft:player3info name {"text":"Sibila Trelawney","bold":true,"color":"gold"}
+execute as @s[scores={conv=7,playerID=4}] run bossbar set minecraft:player4info name {"text":"Sibila Trelawney","bold":true,"color":"gold"}
 execute as @s[scores={conv=8,playerID=1}] run bossbar set minecraft:player1info name {"text":"Pomona Sprout","bold":true,"color":"gold"}
 execute as @s[scores={conv=8,playerID=2}] run bossbar set minecraft:player2info name {"text":"Pomona Sprout","bold":true,"color":"gold"}
 execute as @s[scores={conv=8,playerID=3}] run bossbar set minecraft:player3info name {"text":"Pomona Sprout","bold":true,"color":"gold"}
@@ -38,10 +38,10 @@ execute as @s[scores={conv=9,playerID=1}] run bossbar set minecraft:player1info 
 execute as @s[scores={conv=9,playerID=2}] run bossbar set minecraft:player2info name {"text":"Sirius Black","bold":true,"color":"gold"}
 execute as @s[scores={conv=9,playerID=3}] run bossbar set minecraft:player3info name {"text":"Sirius Black","bold":true,"color":"gold"}
 execute as @s[scores={conv=9,playerID=4}] run bossbar set minecraft:player4info name {"text":"Sirius Black","bold":true,"color":"gold"}
-execute as @s[scores={conv=10,playerID=1}] run bossbar set minecraft:player1info name {"text":"Xenophilius Lovegood","bold":true,"color":"gold"}
-execute as @s[scores={conv=10,playerID=2}] run bossbar set minecraft:player2info name {"text":"Xenophilius Lovegood","bold":true,"color":"gold"}
-execute as @s[scores={conv=10,playerID=3}] run bossbar set minecraft:player3info name {"text":"Xenophilius Lovegood","bold":true,"color":"gold"}
-execute as @s[scores={conv=10,playerID=4}] run bossbar set minecraft:player4info name {"text":"Xenophilius Lovegood","bold":true,"color":"gold"}
+execute as @s[scores={conv=10,playerID=1}] run bossbar set minecraft:player1info name {"text":"Xenofílio Lovegood","bold":true,"color":"gold"}
+execute as @s[scores={conv=10,playerID=2}] run bossbar set minecraft:player2info name {"text":"Xenofílio Lovegood","bold":true,"color":"gold"}
+execute as @s[scores={conv=10,playerID=3}] run bossbar set minecraft:player3info name {"text":"Xenofílio Lovegood","bold":true,"color":"gold"}
+execute as @s[scores={conv=10,playerID=4}] run bossbar set minecraft:player4info name {"text":"Xenofílio Lovegood","bold":true,"color":"gold"}
 execute as @s[scores={conv=11,playerID=1}] run bossbar set minecraft:player1info name {"text":"Sheev","bold":true,"color":"gold"}
 execute as @s[scores={conv=11,playerID=2}] run bossbar set minecraft:player2info name {"text":"Sheev","bold":true,"color":"gold"}
 execute as @s[scores={conv=11,playerID=3}] run bossbar set minecraft:player3info name {"text":"Sheev","bold":true,"color":"gold"}
@@ -74,14 +74,14 @@ execute as @s[scores={conv=18,playerID=1}] if entity @e[tag=startConversationNPC
 execute as @s[scores={conv=18,playerID=2}] if entity @e[tag=startConversationNPC,tag=fred] run bossbar set minecraft:player2info name {"text":"Fred Weasley","bold":true,"color":"gold"}
 execute as @s[scores={conv=18,playerID=3}] if entity @e[tag=startConversationNPC,tag=fred] run bossbar set minecraft:player3info name {"text":"Fred Weasley","bold":true,"color":"gold"}
 execute as @s[scores={conv=18,playerID=4}] if entity @e[tag=startConversationNPC,tag=fred] run bossbar set minecraft:player4info name {"text":"Fred Weasley","bold":true,"color":"gold"}
-execute as @s[scores={conv=18,playerID=1}] if entity @e[tag=startConversationNPC,tag=george] run bossbar set minecraft:player1info name {"text":"George Weasley","bold":true,"color":"gold"}
-execute as @s[scores={conv=18,playerID=2}] if entity @e[tag=startConversationNPC,tag=george] run bossbar set minecraft:player2info name {"text":"George Weasley","bold":true,"color":"gold"}
-execute as @s[scores={conv=18,playerID=3}] if entity @e[tag=startConversationNPC,tag=george] run bossbar set minecraft:player3info name {"text":"George Weasley","bold":true,"color":"gold"}
-execute as @s[scores={conv=18,playerID=4}] if entity @e[tag=startConversationNPC,tag=george] run bossbar set minecraft:player4info name {"text":"George Weasley","bold":true,"color":"gold"}
-execute as @s[scores={conv=19,playerID=1}] run bossbar set minecraft:player1info name {"text":"Ginny Weasley","bold":true,"color":"gold"}
-execute as @s[scores={conv=19,playerID=2}] run bossbar set minecraft:player2info name {"text":"Ginny Weasley","bold":true,"color":"gold"}
-execute as @s[scores={conv=19,playerID=3}] run bossbar set minecraft:player3info name {"text":"Ginny Weasley","bold":true,"color":"gold"}
-execute as @s[scores={conv=19,playerID=4}] run bossbar set minecraft:player4info name {"text":"Ginny Weasley","bold":true,"color":"gold"}
+execute as @s[scores={conv=18,playerID=1}] if entity @e[tag=startConversationNPC,tag=george] run bossbar set minecraft:player1info name {"text":"Jorge Weasley","bold":true,"color":"gold"}
+execute as @s[scores={conv=18,playerID=2}] if entity @e[tag=startConversationNPC,tag=george] run bossbar set minecraft:player2info name {"text":"Jorge Weasley","bold":true,"color":"gold"}
+execute as @s[scores={conv=18,playerID=3}] if entity @e[tag=startConversationNPC,tag=george] run bossbar set minecraft:player3info name {"text":"Jorge Weasley","bold":true,"color":"gold"}
+execute as @s[scores={conv=18,playerID=4}] if entity @e[tag=startConversationNPC,tag=george] run bossbar set minecraft:player4info name {"text":"Jorge Weasley","bold":true,"color":"gold"}
+execute as @s[scores={conv=19,playerID=1}] run bossbar set minecraft:player1info name {"text":"Gina Weasley","bold":true,"color":"gold"}
+execute as @s[scores={conv=19,playerID=2}] run bossbar set minecraft:player2info name {"text":"Gina Weasley","bold":true,"color":"gold"}
+execute as @s[scores={conv=19,playerID=3}] run bossbar set minecraft:player3info name {"text":"Gina Weasley","bold":true,"color":"gold"}
+execute as @s[scores={conv=19,playerID=4}] run bossbar set minecraft:player4info name {"text":"Gina Weasley","bold":true,"color":"gold"}
 execute as @s[scores={conv=20,playerID=1}] run bossbar set minecraft:player1info name {"text":"Griphook","bold":true,"color":"gold"}
 execute as @s[scores={conv=20,playerID=2}] run bossbar set minecraft:player2info name {"text":"Griphook","bold":true,"color":"gold"}
 execute as @s[scores={conv=20,playerID=3}] run bossbar set minecraft:player3info name {"text":"Griphook","bold":true,"color":"gold"}
@@ -110,26 +110,26 @@ execute as @s[scores={conv=26,playerID=1}] run bossbar set minecraft:player1info
 execute as @s[scores={conv=26,playerID=2}] run bossbar set minecraft:player2info name {"text":"Tom","bold":true,"color":"gold"}
 execute as @s[scores={conv=26,playerID=3}] run bossbar set minecraft:player3info name {"text":"Tom","bold":true,"color":"gold"}
 execute as @s[scores={conv=26,playerID=4}] run bossbar set minecraft:player4info name {"text":"Tom","bold":true,"color":"gold"}
-execute as @s[scores={conv=27,playerID=1}] run bossbar set minecraft:player1info name {"text":"Garrick Ollivander","bold":true,"color":"gold"}
-execute as @s[scores={conv=27,playerID=2}] run bossbar set minecraft:player2info name {"text":"Garrick Ollivander","bold":true,"color":"gold"}
-execute as @s[scores={conv=27,playerID=3}] run bossbar set minecraft:player3info name {"text":"Garrick Ollivander","bold":true,"color":"gold"}
-execute as @s[scores={conv=27,playerID=4}] run bossbar set minecraft:player4info name {"text":"Garrick Ollivander","bold":true,"color":"gold"}
-execute as @s[scores={conv=28,playerID=1}] run bossbar set minecraft:player1info name {"text":"Madam Malkin","bold":true,"color":"gold"}
-execute as @s[scores={conv=28,playerID=2}] run bossbar set minecraft:player2info name {"text":"Madam Malkin","bold":true,"color":"gold"}
-execute as @s[scores={conv=28,playerID=3}] run bossbar set minecraft:player3info name {"text":"Madam Malkin","bold":true,"color":"gold"}
-execute as @s[scores={conv=28,playerID=4}] run bossbar set minecraft:player4info name {"text":"Madam Malkin","bold":true,"color":"gold"}
+execute as @s[scores={conv=27,playerID=1}] run bossbar set minecraft:player1info name {"text":"Garrick Olivaras","bold":true,"color":"gold"}
+execute as @s[scores={conv=27,playerID=2}] run bossbar set minecraft:player2info name {"text":"Garrick Olivaras","bold":true,"color":"gold"}
+execute as @s[scores={conv=27,playerID=3}] run bossbar set minecraft:player3info name {"text":"Garrick Olivaras","bold":true,"color":"gold"}
+execute as @s[scores={conv=27,playerID=4}] run bossbar set minecraft:player4info name {"text":"Garrick Olivaras","bold":true,"color":"gold"}
+execute as @s[scores={conv=28,playerID=1}] run bossbar set minecraft:player1info name {"text":"Madame Malkin","bold":true,"color":"gold"}
+execute as @s[scores={conv=28,playerID=2}] run bossbar set minecraft:player2info name {"text":"Madame Malkin","bold":true,"color":"gold"}
+execute as @s[scores={conv=28,playerID=3}] run bossbar set minecraft:player3info name {"text":"Madame Malkin","bold":true,"color":"gold"}
+execute as @s[scores={conv=28,playerID=4}] run bossbar set minecraft:player4info name {"text":"Madame Malkin","bold":true,"color":"gold"}
 execute as @s[scores={conv=29,playerID=1}] run bossbar set minecraft:player1info name {"text":"Booker Blotts","bold":true,"color":"gold"}
 execute as @s[scores={conv=29,playerID=2}] run bossbar set minecraft:player2info name {"text":"Booker Blotts","bold":true,"color":"gold"}
 execute as @s[scores={conv=29,playerID=3}] run bossbar set minecraft:player3info name {"text":"Booker Blotts","bold":true,"color":"gold"}
 execute as @s[scores={conv=29,playerID=4}] run bossbar set minecraft:player4info name {"text":"Booker Blotts","bold":true,"color":"gold"}
-execute as @s[scores={conv=30,playerID=1}] run bossbar set minecraft:player1info name {"text":"Train Conductor","bold":true,"color":"gold"}
-execute as @s[scores={conv=30,playerID=2}] run bossbar set minecraft:player2info name {"text":"Train Conductor","bold":true,"color":"gold"}
-execute as @s[scores={conv=30,playerID=3}] run bossbar set minecraft:player3info name {"text":"Train Conductor","bold":true,"color":"gold"}
-execute as @s[scores={conv=30,playerID=4}] run bossbar set minecraft:player4info name {"text":"Train Conductor","bold":true,"color":"gold"}
-execute as @s[scores={conv=31,playerID=1}] run bossbar set minecraft:player1info name {"text":"Sorting Hat","bold":true,"color":"gold"}
-execute as @s[scores={conv=31,playerID=2}] run bossbar set minecraft:player2info name {"text":"Sorting Hat","bold":true,"color":"gold"}
-execute as @s[scores={conv=31,playerID=3}] run bossbar set minecraft:player3info name {"text":"Sorting Hat","bold":true,"color":"gold"}
-execute as @s[scores={conv=31,playerID=4}] run bossbar set minecraft:player4info name {"text":"Sorting Hat","bold":true,"color":"gold"}
+execute as @s[scores={conv=30,playerID=1}] run bossbar set minecraft:player1info name {"text":"Condutor de Trem","bold":true,"color":"gold"}
+execute as @s[scores={conv=30,playerID=2}] run bossbar set minecraft:player2info name {"text":"Condutor de Trem","bold":true,"color":"gold"}
+execute as @s[scores={conv=30,playerID=3}] run bossbar set minecraft:player3info name {"text":"Condutor de Trem","bold":true,"color":"gold"}
+execute as @s[scores={conv=30,playerID=4}] run bossbar set minecraft:player4info name {"text":"Condutor de Trem","bold":true,"color":"gold"}
+execute as @s[scores={conv=31,playerID=1}] run bossbar set minecraft:player1info name {"text":"Chapéu Seletor","bold":true,"color":"gold"}
+execute as @s[scores={conv=31,playerID=2}] run bossbar set minecraft:player2info name {"text":"Chapéu Seletor","bold":true,"color":"gold"}
+execute as @s[scores={conv=31,playerID=3}] run bossbar set minecraft:player3info name {"text":"Chapéu Seletor","bold":true,"color":"gold"}
+execute as @s[scores={conv=31,playerID=4}] run bossbar set minecraft:player4info name {"text":"Chapéu Seletor","bold":true,"color":"gold"}
 execute as @s[scores={conv=32,playerID=1}] run bossbar set minecraft:player1info name {"text":"Molly Weasley","bold":true,"color":"gold"}
 execute as @s[scores={conv=32,playerID=2}] run bossbar set minecraft:player2info name {"text":"Molly Weasley","bold":true,"color":"gold"}
 execute as @s[scores={conv=32,playerID=3}] run bossbar set minecraft:player3info name {"text":"Molly Weasley","bold":true,"color":"gold"}
@@ -138,22 +138,22 @@ execute as @s[scores={conv=33,playerID=1}] run bossbar set minecraft:player1info
 execute as @s[scores={conv=33,playerID=2}] run bossbar set minecraft:player2info name {"text":"Gemma Farley","bold":true,"color":"gold"}
 execute as @s[scores={conv=33,playerID=3}] run bossbar set minecraft:player3info name {"text":"Gemma Farley","bold":true,"color":"gold"}
 execute as @s[scores={conv=33,playerID=4}] run bossbar set minecraft:player4info name {"text":"Gemma Farley","bold":true,"color":"gold"}
-execute as @s[scores={conv=34,playerID=1}] run bossbar set minecraft:player1info name {"text":"Train Guard","bold":true,"color":"gold"}
-execute as @s[scores={conv=34,playerID=2}] run bossbar set minecraft:player2info name {"text":"Train Guard","bold":true,"color":"gold"}
-execute as @s[scores={conv=34,playerID=3}] run bossbar set minecraft:player3info name {"text":"Train Guard","bold":true,"color":"gold"}
-execute as @s[scores={conv=34,playerID=4}] run bossbar set minecraft:player4info name {"text":"Train Guard","bold":true,"color":"gold"}
-execute as @s[scores={conv=35,playerID=1}] run bossbar set minecraft:player1info name {"text":"Bathilda Bagshot","bold":true,"color":"gold"}
-execute as @s[scores={conv=35,playerID=2}] run bossbar set minecraft:player2info name {"text":"Bathilda Bagshot","bold":true,"color":"gold"}
-execute as @s[scores={conv=35,playerID=3}] run bossbar set minecraft:player3info name {"text":"Bathilda Bagshot","bold":true,"color":"gold"}
-execute as @s[scores={conv=35,playerID=4}] run bossbar set minecraft:player4info name {"text":"Bathilda Bagshot","bold":true,"color":"gold"}
-execute as @s[scores={conv=36,playerID=1}] run bossbar set minecraft:player1info name {"text":"Irma Pince","bold":true,"color":"gold"}
-execute as @s[scores={conv=36,playerID=2}] run bossbar set minecraft:player2info name {"text":"Irma Pince","bold":true,"color":"gold"}
-execute as @s[scores={conv=36,playerID=3}] run bossbar set minecraft:player3info name {"text":"Irma Pince","bold":true,"color":"gold"}
-execute as @s[scores={conv=36,playerID=4}] run bossbar set minecraft:player4info name {"text":"Irma Pince","bold":true,"color":"gold"}
-execute as @s[scores={conv=37,playerID=1}] run bossbar set minecraft:player1info name {"text":"Madam Hooch","bold":true,"color":"gold"}
-execute as @s[scores={conv=37,playerID=2}] run bossbar set minecraft:player2info name {"text":"Madam Hooch","bold":true,"color":"gold"}
-execute as @s[scores={conv=37,playerID=3}] run bossbar set minecraft:player3info name {"text":"Madam Hooch","bold":true,"color":"gold"}
-execute as @s[scores={conv=37,playerID=4}] run bossbar set minecraft:player4info name {"text":"Madam Hooch","bold":true,"color":"gold"}
+execute as @s[scores={conv=34,playerID=1}] run bossbar set minecraft:player1info name {"text":"Guarda de Trem","bold":true,"color":"gold"}
+execute as @s[scores={conv=34,playerID=2}] run bossbar set minecraft:player2info name {"text":"Guarda de Trem","bold":true,"color":"gold"}
+execute as @s[scores={conv=34,playerID=3}] run bossbar set minecraft:player3info name {"text":"Guarda de Trem","bold":true,"color":"gold"}
+execute as @s[scores={conv=34,playerID=4}] run bossbar set minecraft:player4info name {"text":"Guarda de Trem","bold":true,"color":"gold"}
+execute as @s[scores={conv=35,playerID=1}] run bossbar set minecraft:player1info name {"text":"Batilda Bagshot","bold":true,"color":"gold"}
+execute as @s[scores={conv=35,playerID=2}] run bossbar set minecraft:player2info name {"text":"Batilda Bagshot","bold":true,"color":"gold"}
+execute as @s[scores={conv=35,playerID=3}] run bossbar set minecraft:player3info name {"text":"Batilda Bagshot","bold":true,"color":"gold"}
+execute as @s[scores={conv=35,playerID=4}] run bossbar set minecraft:player4info name {"text":"Batilda Bagshot","bold":true,"color":"gold"}
+execute as @s[scores={conv=36,playerID=1}] run bossbar set minecraft:player1info name {"text":"Madame Pince","bold":true,"color":"gold"}
+execute as @s[scores={conv=36,playerID=2}] run bossbar set minecraft:player2info name {"text":"Madame Pince","bold":true,"color":"gold"}
+execute as @s[scores={conv=36,playerID=3}] run bossbar set minecraft:player3info name {"text":"Madame Pince","bold":true,"color":"gold"}
+execute as @s[scores={conv=36,playerID=4}] run bossbar set minecraft:player4info name {"text":"Madame Pince","bold":true,"color":"gold"}
+execute as @s[scores={conv=37,playerID=1}] run bossbar set minecraft:player1info name {"text":"Madame Hooch","bold":true,"color":"gold"}
+execute as @s[scores={conv=37,playerID=2}] run bossbar set minecraft:player2info name {"text":"Madame Hooch","bold":true,"color":"gold"}
+execute as @s[scores={conv=37,playerID=3}] run bossbar set minecraft:player3info name {"text":"Madame Hooch","bold":true,"color":"gold"}
+execute as @s[scores={conv=37,playerID=4}] run bossbar set minecraft:player4info name {"text":"Madame Hooch","bold":true,"color":"gold"}
 execute as @s[scores={conv=38,playerID=1}] run bossbar set minecraft:player1info name {"text":"Percy Weasley","bold":true,"color":"gold"}
 execute as @s[scores={conv=38,playerID=2}] run bossbar set minecraft:player2info name {"text":"Percy Weasley","bold":true,"color":"gold"}
 execute as @s[scores={conv=38,playerID=3}] run bossbar set minecraft:player3info name {"text":"Percy Weasley","bold":true,"color":"gold"}
@@ -162,22 +162,22 @@ execute as @s[scores={conv=39,playerID=1}] run bossbar set minecraft:player1info
 execute as @s[scores={conv=39,playerID=2}] run bossbar set minecraft:player2info name {"text":"Arthur Weasley","bold":true,"color":"gold"}
 execute as @s[scores={conv=39,playerID=3}] run bossbar set minecraft:player3info name {"text":"Arthur Weasley","bold":true,"color":"gold"}
 execute as @s[scores={conv=39,playerID=4}] run bossbar set minecraft:player4info name {"text":"Arthur Weasley","bold":true,"color":"gold"}
-execute as @s[scores={conv=40,playerID=1}] run bossbar set minecraft:player1info name {"text":"Door Guard","bold":true,"color":"gold"}
-execute as @s[scores={conv=40,playerID=2}] run bossbar set minecraft:player2info name {"text":"Door Guard","bold":true,"color":"gold"}
-execute as @s[scores={conv=40,playerID=3}] run bossbar set minecraft:player3info name {"text":"Door Guard","bold":true,"color":"gold"}
-execute as @s[scores={conv=40,playerID=4}] run bossbar set minecraft:player4info name {"text":"Door Guard","bold":true,"color":"gold"}
-execute as @s[scores={conv=41,playerID=1}] run bossbar set minecraft:player1info name {"text":"Door Guard","bold":true,"color":"gold"}
-execute as @s[scores={conv=41,playerID=2}] run bossbar set minecraft:player2info name {"text":"Door Guard","bold":true,"color":"gold"}
-execute as @s[scores={conv=41,playerID=3}] run bossbar set minecraft:player3info name {"text":"Door Guard","bold":true,"color":"gold"}
-execute as @s[scores={conv=41,playerID=4}] run bossbar set minecraft:player4info name {"text":"Door Guard","bold":true,"color":"gold"}
+execute as @s[scores={conv=40,playerID=1}] run bossbar set minecraft:player1info name {"text":"Guarda","bold":true,"color":"gold"}
+execute as @s[scores={conv=40,playerID=2}] run bossbar set minecraft:player2info name {"text":"Guarda","bold":true,"color":"gold"}
+execute as @s[scores={conv=40,playerID=3}] run bossbar set minecraft:player3info name {"text":"Guarda","bold":true,"color":"gold"}
+execute as @s[scores={conv=40,playerID=4}] run bossbar set minecraft:player4info name {"text":"Guarda","bold":true,"color":"gold"}
+execute as @s[scores={conv=41,playerID=1}] run bossbar set minecraft:player1info name {"text":"Guarda","bold":true,"color":"gold"}
+execute as @s[scores={conv=41,playerID=2}] run bossbar set minecraft:player2info name {"text":"Guarda","bold":true,"color":"gold"}
+execute as @s[scores={conv=41,playerID=3}] run bossbar set minecraft:player3info name {"text":"Guarda","bold":true,"color":"gold"}
+execute as @s[scores={conv=41,playerID=4}] run bossbar set minecraft:player4info name {"text":"Guarda","bold":true,"color":"gold"}
 execute as @s[scores={conv=42,playerID=1}] run bossbar set minecraft:player1info name {"text":"Pomona Sprout","bold":true,"color":"gold"}
 execute as @s[scores={conv=42,playerID=2}] run bossbar set minecraft:player2info name {"text":"Pomona Sprout","bold":true,"color":"gold"}
 execute as @s[scores={conv=42,playerID=3}] run bossbar set minecraft:player3info name {"text":"Pomona Sprout","bold":true,"color":"gold"}
 execute as @s[scores={conv=42,playerID=4}] run bossbar set minecraft:player4info name {"text":"Pomona Sprout","bold":true,"color":"gold"}
-execute as @s[scores={conv=43,playerID=1}] run bossbar set minecraft:player1info name {"text":"Cedric Diggory","bold":true,"color":"gold"}
-execute as @s[scores={conv=43,playerID=2}] run bossbar set minecraft:player2info name {"text":"Cedric Diggory","bold":true,"color":"gold"}
-execute as @s[scores={conv=43,playerID=3}] run bossbar set minecraft:player3info name {"text":"Cedric Diggory","bold":true,"color":"gold"}
-execute as @s[scores={conv=43,playerID=4}] run bossbar set minecraft:player4info name {"text":"Cedric Diggory","bold":true,"color":"gold"}
+execute as @s[scores={conv=43,playerID=1}] run bossbar set minecraft:player1info name {"text":"Cedrico Diggory","bold":true,"color":"gold"}
+execute as @s[scores={conv=43,playerID=2}] run bossbar set minecraft:player2info name {"text":"Cedrico Diggory","bold":true,"color":"gold"}
+execute as @s[scores={conv=43,playerID=3}] run bossbar set minecraft:player3info name {"text":"Cedrico Diggory","bold":true,"color":"gold"}
+execute as @s[scores={conv=43,playerID=4}] run bossbar set minecraft:player4info name {"text":"Cedrico Diggory","bold":true,"color":"gold"}
 execute as @s[scores={conv=44,playerID=1}] run bossbar set minecraft:player1info name {"text":"Cassius Carrow","bold":true,"color":"gold"}
 execute as @s[scores={conv=44,playerID=2}] run bossbar set minecraft:player2info name {"text":"Cassius Carrow","bold":true,"color":"gold"}
 execute as @s[scores={conv=44,playerID=3}] run bossbar set minecraft:player3info name {"text":"Cassius Carrow","bold":true,"color":"gold"}
@@ -198,10 +198,10 @@ execute as @s[scores={conv=48,playerID=1}] run bossbar set minecraft:player1info
 execute as @s[scores={conv=48,playerID=2}] run bossbar set minecraft:player2info name {"text":"Archimedes Eeylop","bold":true,"color":"gold"}
 execute as @s[scores={conv=48,playerID=3}] run bossbar set minecraft:player3info name {"text":"Archimedes Eeylop","bold":true,"color":"gold"}
 execute as @s[scores={conv=48,playerID=4}] run bossbar set minecraft:player4info name {"text":"Archimedes Eeylop","bold":true,"color":"gold"}
-execute as @s[scores={conv=49,playerID=1}] run bossbar set minecraft:player1info name {"text":"Madam Potage","bold":true,"color":"gold"}
-execute as @s[scores={conv=49,playerID=2}] run bossbar set minecraft:player2info name {"text":"Madam Potage","bold":true,"color":"gold"}
-execute as @s[scores={conv=49,playerID=3}] run bossbar set minecraft:player3info name {"text":"Madam Potage","bold":true,"color":"gold"}
-execute as @s[scores={conv=49,playerID=4}] run bossbar set minecraft:player4info name {"text":"Madam Potage","bold":true,"color":"gold"}
+execute as @s[scores={conv=49,playerID=1}] run bossbar set minecraft:player1info name {"text":"Madame Potage","bold":true,"color":"gold"}
+execute as @s[scores={conv=49,playerID=2}] run bossbar set minecraft:player2info name {"text":"Madame Potage","bold":true,"color":"gold"}
+execute as @s[scores={conv=49,playerID=3}] run bossbar set minecraft:player3info name {"text":"Madame Potage","bold":true,"color":"gold"}
+execute as @s[scores={conv=49,playerID=4}] run bossbar set minecraft:player4info name {"text":"Madame Potage","bold":true,"color":"gold"}
 execute as @s[scores={conv=50,playerID=1}] run bossbar set minecraft:player1info name {"text":"Samwise Wiseacre","bold":true,"color":"gold"}
 execute as @s[scores={conv=50,playerID=2}] run bossbar set minecraft:player2info name {"text":"Samwise Wiseacre","bold":true,"color":"gold"}
 execute as @s[scores={conv=50,playerID=3}] run bossbar set minecraft:player3info name {"text":"Samwise Wiseacre","bold":true,"color":"gold"}
@@ -282,10 +282,10 @@ execute as @s[scores={conv=72,playerID=1}] if entity @e[tag=startConversationNPC
 execute as @s[scores={conv=72,playerID=2}] if entity @e[tag=startConversationNPC,tag=fred] run bossbar set minecraft:player2info name {"text":"Fred Weasley","bold":true,"color":"gold"}
 execute as @s[scores={conv=72,playerID=3}] if entity @e[tag=startConversationNPC,tag=fred] run bossbar set minecraft:player3info name {"text":"Fred Weasley","bold":true,"color":"gold"}
 execute as @s[scores={conv=72,playerID=4}] if entity @e[tag=startConversationNPC,tag=fred] run bossbar set minecraft:player4info name {"text":"Fred Weasley","bold":true,"color":"gold"}
-execute as @s[scores={conv=72,playerID=1}] if entity @e[tag=startConversationNPC,tag=george] run bossbar set minecraft:player1info name {"text":"George Weasley","bold":true,"color":"gold"}
-execute as @s[scores={conv=72,playerID=2}] if entity @e[tag=startConversationNPC,tag=george] run bossbar set minecraft:player2info name {"text":"George Weasley","bold":true,"color":"gold"}
-execute as @s[scores={conv=72,playerID=3}] if entity @e[tag=startConversationNPC,tag=george] run bossbar set minecraft:player3info name {"text":"George Weasley","bold":true,"color":"gold"}
-execute as @s[scores={conv=72,playerID=4}] if entity @e[tag=startConversationNPC,tag=george] run bossbar set minecraft:player4info name {"text":"George Weasley","bold":true,"color":"gold"}
+execute as @s[scores={conv=72,playerID=1}] if entity @e[tag=startConversationNPC,tag=george] run bossbar set minecraft:player1info name {"text":"Jorge Weasley","bold":true,"color":"gold"}
+execute as @s[scores={conv=72,playerID=2}] if entity @e[tag=startConversationNPC,tag=george] run bossbar set minecraft:player2info name {"text":"Jorge Weasley","bold":true,"color":"gold"}
+execute as @s[scores={conv=72,playerID=3}] if entity @e[tag=startConversationNPC,tag=george] run bossbar set minecraft:player3info name {"text":"Jorge Weasley","bold":true,"color":"gold"}
+execute as @s[scores={conv=72,playerID=4}] if entity @e[tag=startConversationNPC,tag=george] run bossbar set minecraft:player4info name {"text":"Jorge Weasley","bold":true,"color":"gold"}
 execute as @s[scores={conv=73,playerID=1}] run bossbar set minecraft:player1info name {"text":"Avery Abbott","bold":true,"color":"gold"}
 execute as @s[scores={conv=73,playerID=2}] run bossbar set minecraft:player2info name {"text":"Avery Abbott","bold":true,"color":"gold"}
 execute as @s[scores={conv=73,playerID=3}] run bossbar set minecraft:player3info name {"text":"Avery Abbott","bold":true,"color":"gold"}
@@ -319,10 +319,10 @@ execute as @s[scores={conv=110,playerID=2}] run bossbar set minecraft:player2inf
 execute as @s[scores={conv=110,playerID=3}] run bossbar set minecraft:player3info name {"text":"Wilton Hemlock","bold":true,"color":"gold"}
 execute as @s[scores={conv=110,playerID=4}] run bossbar set minecraft:player4info name {"text":"Wilton Hemlock","bold":true,"color":"gold"}
 
-execute as @s[scores={conv=111,playerID=1}] run bossbar set minecraft:player1info name {"text":"Madam Rosmerta","bold":true,"color":"gold"}
-execute as @s[scores={conv=111,playerID=2}] run bossbar set minecraft:player2info name {"text":"Madam Rosmerta","bold":true,"color":"gold"}
-execute as @s[scores={conv=111,playerID=3}] run bossbar set minecraft:player3info name {"text":"Madam Rosmerta","bold":true,"color":"gold"}
-execute as @s[scores={conv=111,playerID=4}] run bossbar set minecraft:player4info name {"text":"Madam Rosmerta","bold":true,"color":"gold"}
+execute as @s[scores={conv=111,playerID=1}] run bossbar set minecraft:player1info name {"text":"Madame Rosmerta","bold":true,"color":"gold"}
+execute as @s[scores={conv=111,playerID=2}] run bossbar set minecraft:player2info name {"text":"Madame Rosmerta","bold":true,"color":"gold"}
+execute as @s[scores={conv=111,playerID=3}] run bossbar set minecraft:player3info name {"text":"Madame Rosmerta","bold":true,"color":"gold"}
+execute as @s[scores={conv=111,playerID=4}] run bossbar set minecraft:player4info name {"text":"Madame Rosmerta","bold":true,"color":"gold"}
 execute as @s[scores={conv=112,playerID=1}] run bossbar set minecraft:player1info name {"text":"Ambrosius Flume","bold":true,"color":"gold"}
 execute as @s[scores={conv=112,playerID=2}] run bossbar set minecraft:player2info name {"text":"Ambrosius Flume","bold":true,"color":"gold"}
 execute as @s[scores={conv=112,playerID=3}] run bossbar set minecraft:player3info name {"text":"Ambrosius Flume","bold":true,"color":"gold"}
@@ -439,10 +439,10 @@ execute as @s[scores={conv=206,playerID=1}] run bossbar set minecraft:player1inf
 execute as @s[scores={conv=206,playerID=2}] run bossbar set minecraft:player2info name {"text":"Egbert Conifer","bold":true,"color":"gold"}
 execute as @s[scores={conv=206,playerID=3}] run bossbar set minecraft:player3info name {"text":"Egbert Conifer","bold":true,"color":"gold"}
 execute as @s[scores={conv=206,playerID=4}] run bossbar set minecraft:player4info name {"text":"Egbert Conifer","bold":true,"color":"gold"}
-execute as @s[scores={conv=207,playerID=1}] run bossbar set minecraft:player1info name {"text":"Madam Puddifoot","bold":true,"color":"gold"}
-execute as @s[scores={conv=207,playerID=2}] run bossbar set minecraft:player2info name {"text":"Madam Puddifoot","bold":true,"color":"gold"}
-execute as @s[scores={conv=207,playerID=3}] run bossbar set minecraft:player3info name {"text":"Madam Puddifoot","bold":true,"color":"gold"}
-execute as @s[scores={conv=207,playerID=4}] run bossbar set minecraft:player4info name {"text":"Madam Puddifoot","bold":true,"color":"gold"}
+execute as @s[scores={conv=207,playerID=1}] run bossbar set minecraft:player1info name {"text":"Madame Puddifoot","bold":true,"color":"gold"}
+execute as @s[scores={conv=207,playerID=2}] run bossbar set minecraft:player2info name {"text":"Madame Puddifoot","bold":true,"color":"gold"}
+execute as @s[scores={conv=207,playerID=3}] run bossbar set minecraft:player3info name {"text":"Madame Puddifoot","bold":true,"color":"gold"}
+execute as @s[scores={conv=207,playerID=4}] run bossbar set minecraft:player4info name {"text":"Madame Puddifoot","bold":true,"color":"gold"}
 execute as @s[scores={conv=208,playerID=1}] run bossbar set minecraft:player1info name {"text":"Jasper Arbutus","bold":true,"color":"gold"}
 execute as @s[scores={conv=208,playerID=2}] run bossbar set minecraft:player2info name {"text":"Jasper Arbutus","bold":true,"color":"gold"}
 execute as @s[scores={conv=208,playerID=3}] run bossbar set minecraft:player3info name {"text":"Jasper Arbutus","bold":true,"color":"gold"}
@@ -451,10 +451,10 @@ execute as @s[scores={conv=215,playerID=1}] run bossbar set minecraft:player1inf
 execute as @s[scores={conv=215,playerID=2}] run bossbar set minecraft:player2info name {"text":"Florean Fortescue","bold":true,"color":"gold"}
 execute as @s[scores={conv=215,playerID=3}] run bossbar set minecraft:player3info name {"text":"Florean Fortescue","bold":true,"color":"gold"}
 execute as @s[scores={conv=215,playerID=4}] run bossbar set minecraft:player4info name {"text":"Florean Fortescue","bold":true,"color":"gold"}
-execute as @s[scores={conv=216,playerID=1}] run bossbar set minecraft:player1info name {"text":"Pecival Macnair","bold":true,"color":"gold"}
-execute as @s[scores={conv=216,playerID=2}] run bossbar set minecraft:player2info name {"text":"Pecival Macnair","bold":true,"color":"gold"}
-execute as @s[scores={conv=216,playerID=3}] run bossbar set minecraft:player3info name {"text":"Pecival Macnair","bold":true,"color":"gold"}
-execute as @s[scores={conv=216,playerID=4}] run bossbar set minecraft:player4info name {"text":"Pecival Macnair","bold":true,"color":"gold"}
+execute as @s[scores={conv=216,playerID=1}] run bossbar set minecraft:player1info name {"text":"Percival Macnair","bold":true,"color":"gold"}
+execute as @s[scores={conv=216,playerID=2}] run bossbar set minecraft:player2info name {"text":"Percival Macnair","bold":true,"color":"gold"}
+execute as @s[scores={conv=216,playerID=3}] run bossbar set minecraft:player3info name {"text":"Percival Macnair","bold":true,"color":"gold"}
+execute as @s[scores={conv=216,playerID=4}] run bossbar set minecraft:player4info name {"text":"Percival Macnair","bold":true,"color":"gold"}
 execute as @s[scores={conv=218,playerID=1}] run bossbar set minecraft:player1info name {"text":"Alister Macmillan","bold":true,"color":"gold"}
 execute as @s[scores={conv=218,playerID=2}] run bossbar set minecraft:player2info name {"text":"Alister Macmillan","bold":true,"color":"gold"}
 execute as @s[scores={conv=218,playerID=3}] run bossbar set minecraft:player3info name {"text":"Alister Macmillan","bold":true,"color":"gold"}
@@ -463,54 +463,54 @@ execute as @s[scores={conv=219,playerID=1}] run bossbar set minecraft:player1inf
 execute as @s[scores={conv=219,playerID=2}] run bossbar set minecraft:player2info name {"text":"Wilkie Twycross","bold":true,"color":"gold"}
 execute as @s[scores={conv=219,playerID=3}] run bossbar set minecraft:player3info name {"text":"Wilkie Twycross","bold":true,"color":"gold"}
 execute as @s[scores={conv=219,playerID=4}] run bossbar set minecraft:player4info name {"text":"Wilkie Twycross","bold":true,"color":"gold"}
-execute as @s[scores={conv=220,playerID=1}] run bossbar set minecraft:player1info name {"text":"Mundungus Fletcher","bold":true,"color":"gold"}
-execute as @s[scores={conv=220,playerID=2}] run bossbar set minecraft:player2info name {"text":"Mundungus Fletcher","bold":true,"color":"gold"}
-execute as @s[scores={conv=220,playerID=3}] run bossbar set minecraft:player3info name {"text":"Mundungus Fletcher","bold":true,"color":"gold"}
-execute as @s[scores={conv=220,playerID=4}] run bossbar set minecraft:player4info name {"text":"Mundungus Fletcher","bold":true,"color":"gold"}
-execute as @s[scores={conv=221,playerID=1}] run bossbar set minecraft:player1info name {"text":"Kingsley Shacklebolt","bold":true,"color":"gold"}
-execute as @s[scores={conv=221,playerID=2}] run bossbar set minecraft:player2info name {"text":"Kingsley Shacklebolt","bold":true,"color":"gold"}
-execute as @s[scores={conv=221,playerID=3}] run bossbar set minecraft:player3info name {"text":"Kingsley Shacklebolt","bold":true,"color":"gold"}
-execute as @s[scores={conv=221,playerID=4}] run bossbar set minecraft:player4info name {"text":"Kingsley Shacklebolt","bold":true,"color":"gold"}
-execute as @s[scores={conv=222,playerID=1}] run bossbar set minecraft:player1info name {"text":"Nymphadora Tonks","bold":true,"color":"gold"}
-execute as @s[scores={conv=222,playerID=2}] run bossbar set minecraft:player2info name {"text":"Nymphadora Tonks","bold":true,"color":"gold"}
-execute as @s[scores={conv=222,playerID=3}] run bossbar set minecraft:player3info name {"text":"Nymphadora Tonks","bold":true,"color":"gold"}
-execute as @s[scores={conv=222,playerID=4}] run bossbar set minecraft:player4info name {"text":"Nymphadora Tonks","bold":true,"color":"gold"}
+execute as @s[scores={conv=220,playerID=1}] run bossbar set minecraft:player1info name {"text":"Mundungo Fletcher","bold":true,"color":"gold"}
+execute as @s[scores={conv=220,playerID=2}] run bossbar set minecraft:player2info name {"text":"Mundungo Fletcher","bold":true,"color":"gold"}
+execute as @s[scores={conv=220,playerID=3}] run bossbar set minecraft:player3info name {"text":"Mundungo Fletcher","bold":true,"color":"gold"}
+execute as @s[scores={conv=220,playerID=4}] run bossbar set minecraft:player4info name {"text":"Mundungo Fletcher","bold":true,"color":"gold"}
+execute as @s[scores={conv=221,playerID=1}] run bossbar set minecraft:player1info name {"text":"Quim Shacklebolt","bold":true,"color":"gold"}
+execute as @s[scores={conv=221,playerID=2}] run bossbar set minecraft:player2info name {"text":"Quim Shacklebolt","bold":true,"color":"gold"}
+execute as @s[scores={conv=221,playerID=3}] run bossbar set minecraft:player3info name {"text":"Quim Shacklebolt","bold":true,"color":"gold"}
+execute as @s[scores={conv=221,playerID=4}] run bossbar set minecraft:player4info name {"text":"Quim Shacklebolt","bold":true,"color":"gold"}
+execute as @s[scores={conv=222,playerID=1}] run bossbar set minecraft:player1info name {"text":"Ninfadora Tonks","bold":true,"color":"gold"}
+execute as @s[scores={conv=222,playerID=2}] run bossbar set minecraft:player2info name {"text":"Ninfadora Tonks","bold":true,"color":"gold"}
+execute as @s[scores={conv=222,playerID=3}] run bossbar set minecraft:player3info name {"text":"Ninfadora Tonks","bold":true,"color":"gold"}
+execute as @s[scores={conv=222,playerID=4}] run bossbar set minecraft:player4info name {"text":"Ninfadora Tonks","bold":true,"color":"gold"}
 execute as @s[scores={conv=345,playerID=1}] run bossbar set minecraft:player1info name {"text":"Sally Smith","bold":true,"color":"gold"}
 execute as @s[scores={conv=345,playerID=2}] run bossbar set minecraft:player2info name {"text":"Sally Smith","bold":true,"color":"gold"}
 execute as @s[scores={conv=345,playerID=3}] run bossbar set minecraft:player3info name {"text":"Sally Smith","bold":true,"color":"gold"}
 execute as @s[scores={conv=345,playerID=4}] run bossbar set minecraft:player4info name {"text":"Sally Smith","bold":true,"color":"gold"}
-execute as @s[scores={conv=382,playerID=1}] run bossbar set minecraft:player1info name {"text":"Fat Friar","bold":true,"color":"gold"}
-execute as @s[scores={conv=382,playerID=2}] run bossbar set minecraft:player2info name {"text":"Fat Friar","bold":true,"color":"gold"}
-execute as @s[scores={conv=382,playerID=3}] run bossbar set minecraft:player3info name {"text":"Fat Friar","bold":true,"color":"gold"}
-execute as @s[scores={conv=382,playerID=4}] run bossbar set minecraft:player4info name {"text":"Fat Friar","bold":true,"color":"gold"}
-execute as @s[scores={conv=383,playerID=1}] run bossbar set minecraft:player1info name {"text":"Helena Ravenclaw","bold":true,"color":"gold"}
-execute as @s[scores={conv=383,playerID=2}] run bossbar set minecraft:player2info name {"text":"Helena Ravenclaw","bold":true,"color":"gold"}
-execute as @s[scores={conv=383,playerID=3}] run bossbar set minecraft:player3info name {"text":"Helena Ravenclaw","bold":true,"color":"gold"}
-execute as @s[scores={conv=383,playerID=4}] run bossbar set minecraft:player4info name {"text":"Helena Ravenclaw","bold":true,"color":"gold"}
-execute as @s[scores={conv=384,playerID=1}] run bossbar set minecraft:player1info name {"text":"Bloody Baron","bold":true,"color":"gold"}
-execute as @s[scores={conv=384,playerID=2}] run bossbar set minecraft:player2info name {"text":"Bloody Baron","bold":true,"color":"gold"}
-execute as @s[scores={conv=384,playerID=3}] run bossbar set minecraft:player3info name {"text":"Bloody Baron","bold":true,"color":"gold"}
-execute as @s[scores={conv=384,playerID=4}] run bossbar set minecraft:player4info name {"text":"Bloody Baron","bold":true,"color":"gold"}
-execute as @s[scores={conv=385,playerID=1}] run bossbar set minecraft:player1info name {"text":"Cuthbert Binns","bold":true,"color":"gold"}
-execute as @s[scores={conv=385,playerID=2}] run bossbar set minecraft:player2info name {"text":"Cuthbert Binns","bold":true,"color":"gold"}
-execute as @s[scores={conv=385,playerID=3}] run bossbar set minecraft:player3info name {"text":"Cuthbert Binns","bold":true,"color":"gold"}
-execute as @s[scores={conv=385,playerID=4}] run bossbar set minecraft:player4info name {"text":"Cuthbert Binns","bold":true,"color":"gold"}
-execute as @s[scores={conv=386,playerID=1}] run bossbar set minecraft:player1info name {"text":"Sir Nicholas","bold":true,"color":"gold"}
-execute as @s[scores={conv=386,playerID=2}] run bossbar set minecraft:player2info name {"text":"Sir Nicholas","bold":true,"color":"gold"}
-execute as @s[scores={conv=386,playerID=3}] run bossbar set minecraft:player3info name {"text":"Sir Nicholas","bold":true,"color":"gold"}
-execute as @s[scores={conv=386,playerID=4}] run bossbar set minecraft:player4info name {"text":"Sir Nicholas","bold":true,"color":"gold"}
-execute as @s[scores={conv=387,playerID=1}] run bossbar set minecraft:player1info name {"text":"Myrtle Warren","bold":true,"color":"gold"}
-execute as @s[scores={conv=387,playerID=2}] run bossbar set minecraft:player2info name {"text":"Myrtle Warren","bold":true,"color":"gold"}
-execute as @s[scores={conv=387,playerID=3}] run bossbar set minecraft:player3info name {"text":"Myrtle Warren","bold":true,"color":"gold"}
-execute as @s[scores={conv=387,playerID=4}] run bossbar set minecraft:player4info name {"text":"Myrtle Warren","bold":true,"color":"gold"}
+execute as @s[scores={conv=382,playerID=1}] run bossbar set minecraft:player1info name {"text":"Frei Gorducho","bold":true,"color":"gold"}
+execute as @s[scores={conv=382,playerID=2}] run bossbar set minecraft:player2info name {"text":"Frei Gorducho","bold":true,"color":"gold"}
+execute as @s[scores={conv=382,playerID=3}] run bossbar set minecraft:player3info name {"text":"Frei Gorducho","bold":true,"color":"gold"}
+execute as @s[scores={conv=382,playerID=4}] run bossbar set minecraft:player4info name {"text":"Frei Gorducho","bold":true,"color":"gold"}
+execute as @s[scores={conv=383,playerID=1}] run bossbar set minecraft:player1info name {"text":"Dama Cinzenta","bold":true,"color":"gold"}
+execute as @s[scores={conv=383,playerID=2}] run bossbar set minecraft:player2info name {"text":"Dama Cinzenta","bold":true,"color":"gold"}
+execute as @s[scores={conv=383,playerID=3}] run bossbar set minecraft:player3info name {"text":"Dama Cinzenta","bold":true,"color":"gold"}
+execute as @s[scores={conv=383,playerID=4}] run bossbar set minecraft:player4info name {"text":"Dama Cinzenta","bold":true,"color":"gold"}
+execute as @s[scores={conv=384,playerID=1}] run bossbar set minecraft:player1info name {"text":"Barão Sangrento","bold":true,"color":"gold"}
+execute as @s[scores={conv=384,playerID=2}] run bossbar set minecraft:player2info name {"text":"Barão Sangrento","bold":true,"color":"gold"}
+execute as @s[scores={conv=384,playerID=3}] run bossbar set minecraft:player3info name {"text":"Barão Sangrento","bold":true,"color":"gold"}
+execute as @s[scores={conv=384,playerID=4}] run bossbar set minecraft:player4info name {"text":"Barão Sangrento","bold":true,"color":"gold"}
+execute as @s[scores={conv=385,playerID=1}] run bossbar set minecraft:player1info name {"text":"Professor Binns","bold":true,"color":"gold"}
+execute as @s[scores={conv=385,playerID=2}] run bossbar set minecraft:player2info name {"text":"Professor Binns","bold":true,"color":"gold"}
+execute as @s[scores={conv=385,playerID=3}] run bossbar set minecraft:player3info name {"text":"Professor Binns","bold":true,"color":"gold"}
+execute as @s[scores={conv=385,playerID=4}] run bossbar set minecraft:player4info name {"text":"Professor Binns","bold":true,"color":"gold"}
+execute as @s[scores={conv=386,playerID=1}] run bossbar set minecraft:player1info name {"text":"Nick Quase Sem Cabeça","bold":true,"color":"gold"}
+execute as @s[scores={conv=386,playerID=2}] run bossbar set minecraft:player2info name {"text":"Nick Quase Sem Cabeça","bold":true,"color":"gold"}
+execute as @s[scores={conv=386,playerID=3}] run bossbar set minecraft:player3info name {"text":"Nick Quase Sem Cabeça","bold":true,"color":"gold"}
+execute as @s[scores={conv=386,playerID=4}] run bossbar set minecraft:player4info name {"text":"Nick Quase Sem Cabeça","bold":true,"color":"gold"}
+execute as @s[scores={conv=387,playerID=1}] run bossbar set minecraft:player1info name {"text":"Murta Que Geme","bold":true,"color":"gold"}
+execute as @s[scores={conv=387,playerID=2}] run bossbar set minecraft:player2info name {"text":"Murta Que Geme","bold":true,"color":"gold"}
+execute as @s[scores={conv=387,playerID=3}] run bossbar set minecraft:player3info name {"text":"Murta Que Geme","bold":true,"color":"gold"}
+execute as @s[scores={conv=387,playerID=4}] run bossbar set minecraft:player4info name {"text":"Murta Que Geme","bold":true,"color":"gold"}
 execute as @s[scores={conv=388,playerID=1}] run bossbar set minecraft:player1info name {"text":"Aberforth","bold":true,"color":"gold"}
 execute as @s[scores={conv=388,playerID=2}] run bossbar set minecraft:player2info name {"text":"Aberforth","bold":true,"color":"gold"}
 execute as @s[scores={conv=388,playerID=3}] run bossbar set minecraft:player3info name {"text":"Aberforth","bold":true,"color":"gold"}
 execute as @s[scores={conv=388,playerID=4}] run bossbar set minecraft:player4info name {"text":"Aberforth","bold":true,"color":"gold"}
-execute as @s[scores={conv=413,playerID=1}] run bossbar set minecraft:player1info name {"text":"Lucius Malfoy","bold":true,"color":"gold"}
-execute as @s[scores={conv=413,playerID=2}] run bossbar set minecraft:player2info name {"text":"Lucius Malfoy","bold":true,"color":"gold"}
-execute as @s[scores={conv=413,playerID=3}] run bossbar set minecraft:player3info name {"text":"Lucius Malfoy","bold":true,"color":"gold"}
-execute as @s[scores={conv=413,playerID=4}] run bossbar set minecraft:player4info name {"text":"Lucius Malfoy","bold":true,"color":"gold"}
+execute as @s[scores={conv=413,playerID=1}] run bossbar set minecraft:player1info name {"text":"Lucio Malfoy","bold":true,"color":"gold"}
+execute as @s[scores={conv=413,playerID=2}] run bossbar set minecraft:player2info name {"text":"Lucio Malfoy","bold":true,"color":"gold"}
+execute as @s[scores={conv=413,playerID=3}] run bossbar set minecraft:player3info name {"text":"Lucio Malfoy","bold":true,"color":"gold"}
+execute as @s[scores={conv=413,playerID=4}] run bossbar set minecraft:player4info name {"text":"Lucio Malfoy","bold":true,"color":"gold"}
 execute as @s[scores={conv=414,playerID=1}] run bossbar set minecraft:player1info name {"text":"Narcissa Malfoy","bold":true,"color":"gold"}
 execute as @s[scores={conv=414,playerID=2}] run bossbar set minecraft:player2info name {"text":"Narcissa Malfoy","bold":true,"color":"gold"}
 execute as @s[scores={conv=414,playerID=3}] run bossbar set minecraft:player3info name {"text":"Narcissa Malfoy","bold":true,"color":"gold"}
@@ -523,14 +523,14 @@ execute as @s[scores={conv=416,playerID=1}] run bossbar set minecraft:player1inf
 execute as @s[scores={conv=416,playerID=2}] run bossbar set minecraft:player2info name {"text":"Demelza Robins","bold":true,"color":"gold"}
 execute as @s[scores={conv=416,playerID=3}] run bossbar set minecraft:player3info name {"text":"Demelza Robins","bold":true,"color":"gold"}
 execute as @s[scores={conv=416,playerID=4}] run bossbar set minecraft:player4info name {"text":"Demelza Robins","bold":true,"color":"gold"}
-execute as @s[scores={conv=418,playerID=1}] run bossbar set minecraft:player1info name {"text":"Marietta Edgecombe","bold":true,"color":"gold"}
-execute as @s[scores={conv=418,playerID=2}] run bossbar set minecraft:player2info name {"text":"Marietta Edgecombe","bold":true,"color":"gold"}
-execute as @s[scores={conv=418,playerID=3}] run bossbar set minecraft:player3info name {"text":"Marietta Edgecombe","bold":true,"color":"gold"}
-execute as @s[scores={conv=418,playerID=4}] run bossbar set minecraft:player4info name {"text":"Marietta Edgecombe","bold":true,"color":"gold"}
-execute as @s[scores={conv=419,playerID=1}] run bossbar set minecraft:player1info name {"text":"Katie Bell","bold":true,"color":"gold"}
-execute as @s[scores={conv=419,playerID=2}] run bossbar set minecraft:player2info name {"text":"Katie Bell","bold":true,"color":"gold"}
-execute as @s[scores={conv=419,playerID=3}] run bossbar set minecraft:player3info name {"text":"Katie Bell","bold":true,"color":"gold"}
-execute as @s[scores={conv=419,playerID=4}] run bossbar set minecraft:player4info name {"text":"Katie Bell","bold":true,"color":"gold"}
+execute as @s[scores={conv=418,playerID=1}] run bossbar set minecraft:player1info name {"text":"Marieta Edgecombe","bold":true,"color":"gold"}
+execute as @s[scores={conv=418,playerID=2}] run bossbar set minecraft:player2info name {"text":"Marieta Edgecombe","bold":true,"color":"gold"}
+execute as @s[scores={conv=418,playerID=3}] run bossbar set minecraft:player3info name {"text":"Marieta Edgecombe","bold":true,"color":"gold"}
+execute as @s[scores={conv=418,playerID=4}] run bossbar set minecraft:player4info name {"text":"Marieta Edgecombe","bold":true,"color":"gold"}
+execute as @s[scores={conv=419,playerID=1}] run bossbar set minecraft:player1info name {"text":"Cátia Bell","bold":true,"color":"gold"}
+execute as @s[scores={conv=419,playerID=2}] run bossbar set minecraft:player2info name {"text":"Cátia Bell","bold":true,"color":"gold"}
+execute as @s[scores={conv=419,playerID=3}] run bossbar set minecraft:player3info name {"text":"Cátia Bell","bold":true,"color":"gold"}
+execute as @s[scores={conv=419,playerID=4}] run bossbar set minecraft:player4info name {"text":"Cátia Bell","bold":true,"color":"gold"}
 execute as @s[scores={conv=420,playerID=1}] run bossbar set minecraft:player1info name {"text":"Theodore Nott","bold":true,"color":"gold"}
 execute as @s[scores={conv=420,playerID=2}] run bossbar set minecraft:player2info name {"text":"Theodore Nott","bold":true,"color":"gold"}
 execute as @s[scores={conv=420,playerID=3}] run bossbar set minecraft:player3info name {"text":"Theodore Nott","bold":true,"color":"gold"}
@@ -559,18 +559,18 @@ execute as @s[scores={conv=428,playerID=2}] run bossbar set minecraft:player2inf
 execute as @s[scores={conv=428,playerID=1}] run bossbar set minecraft:player1info name {"text":"Kevin Lethas","bold":true,"color":"gold"}
 execute as @s[scores={conv=428,playerID=3}] run bossbar set minecraft:player3info name {"text":"Kevin Lethas","bold":true,"color":"gold"}
 execute as @s[scores={conv=428,playerID=4}] run bossbar set minecraft:player4info name {"text":"Kevin Lethas","bold":true,"color":"gold"}
-execute as @s[scores={conv=436,playerID=2}] run bossbar set minecraft:player2info name {"text":"Zacherias Smith","bold":true,"color":"gold"}
-execute as @s[scores={conv=436,playerID=1}] run bossbar set minecraft:player1info name {"text":"Zacherias Smith","bold":true,"color":"gold"}
-execute as @s[scores={conv=436,playerID=3}] run bossbar set minecraft:player3info name {"text":"Zacherias Smith","bold":true,"color":"gold"}
-execute as @s[scores={conv=436,playerID=4}] run bossbar set minecraft:player4info name {"text":"Zacherias Smith","bold":true,"color":"gold"}
-execute as @s[scores={conv=437,playerID=2}] run bossbar set minecraft:player2info name {"text":"Michael Corner","bold":true,"color":"gold"}
-execute as @s[scores={conv=437,playerID=1}] run bossbar set minecraft:player1info name {"text":"Michael Corner","bold":true,"color":"gold"}
-execute as @s[scores={conv=437,playerID=3}] run bossbar set minecraft:player3info name {"text":"Michael Corner","bold":true,"color":"gold"}
-execute as @s[scores={conv=437,playerID=4}] run bossbar set minecraft:player4info name {"text":"Michael Corner","bold":true,"color":"gold"}
-execute as @s[scores={conv=438,playerID=2}] run bossbar set minecraft:player2info name {"text":"Millicent Bulstrode","bold":true,"color":"gold"}
-execute as @s[scores={conv=438,playerID=1}] run bossbar set minecraft:player1info name {"text":"Millicent Bulstrode","bold":true,"color":"gold"}
-execute as @s[scores={conv=438,playerID=3}] run bossbar set minecraft:player3info name {"text":"Millicent Bulstrode","bold":true,"color":"gold"}
-execute as @s[scores={conv=438,playerID=4}] run bossbar set minecraft:player4info name {"text":"Millicent Bulstrode","bold":true,"color":"gold"}
+execute as @s[scores={conv=436,playerID=2}] run bossbar set minecraft:player2info name {"text":"Zacharias Smith","bold":true,"color":"gold"}
+execute as @s[scores={conv=436,playerID=1}] run bossbar set minecraft:player1info name {"text":"Zacharias Smith","bold":true,"color":"gold"}
+execute as @s[scores={conv=436,playerID=3}] run bossbar set minecraft:player3info name {"text":"Zacharias Smith","bold":true,"color":"gold"}
+execute as @s[scores={conv=436,playerID=4}] run bossbar set minecraft:player4info name {"text":"Zacharias Smith","bold":true,"color":"gold"}
+execute as @s[scores={conv=437,playerID=2}] run bossbar set minecraft:player2info name {"text":"Miguel Corner","bold":true,"color":"gold"}
+execute as @s[scores={conv=437,playerID=1}] run bossbar set minecraft:player1info name {"text":"Miguel Corner","bold":true,"color":"gold"}
+execute as @s[scores={conv=437,playerID=3}] run bossbar set minecraft:player3info name {"text":"Miguel Corner","bold":true,"color":"gold"}
+execute as @s[scores={conv=437,playerID=4}] run bossbar set minecraft:player4info name {"text":"Miguel Corner","bold":true,"color":"gold"}
+execute as @s[scores={conv=438,playerID=2}] run bossbar set minecraft:player2info name {"text":"Emilia Bulstrode","bold":true,"color":"gold"}
+execute as @s[scores={conv=438,playerID=1}] run bossbar set minecraft:player1info name {"text":"Emilia Bulstrode","bold":true,"color":"gold"}
+execute as @s[scores={conv=438,playerID=3}] run bossbar set minecraft:player3info name {"text":"Emilia Bulstrode","bold":true,"color":"gold"}
+execute as @s[scores={conv=438,playerID=4}] run bossbar set minecraft:player4info name {"text":"Emilia Bulstrode","bold":true,"color":"gold"}
 execute as @s[scores={conv=439,playerID=2}] run bossbar set minecraft:player2info name {"text":"Kevin Entwhistle","bold":true,"color":"gold"}
 execute as @s[scores={conv=439,playerID=1}] run bossbar set minecraft:player1info name {"text":"Kevin Entwhistle","bold":true,"color":"gold"}
 execute as @s[scores={conv=439,playerID=3}] run bossbar set minecraft:player3info name {"text":"Kevin Entwhistle","bold":true,"color":"gold"}

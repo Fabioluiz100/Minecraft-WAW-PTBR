@@ -27,7 +27,7 @@ tag @s[scores={convState=0},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Preciso visitar Green Leaf. Um Knarl destruiu meu jardim inteiro depois que tentei alimentá-lo! E justo quando eu tinha me livrado da infestação de gnomos de jardim...  \\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Preciso visitar Green Leaf. Um Orriço destruiu todo o meu jardim depois que tentei alimentá-lo! E assim como me livrei da infestação de gnomos de jardim...  \\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

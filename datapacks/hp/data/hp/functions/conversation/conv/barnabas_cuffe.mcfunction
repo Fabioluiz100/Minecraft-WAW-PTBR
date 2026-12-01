@@ -27,7 +27,7 @@ tag @s[scores={convState=0},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Sai da minha frente, criança. Não vê que estou ocupada? Tenho prazos a cumprir!\\n\\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Saia do meu caminho, criança. Você não vê que estou ocupado? Eu tenho prazos!\\n\\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -63,7 +63,7 @@ tag @s[scores={convState=1},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Eu já te disse! Estou ocupado demais para lidar com você agora!\\n\\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Eu já te disse! Estou muito ocupado para lidar com você agora!\\n\\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -136,7 +136,7 @@ tag @s[scores={convState=3},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" É mesmo? Ele não recebeu a encomenda? Essa é a função do Lethas! Acabou de contratar aquele inexperiente. Preguiçoso de marca maior. Vá encontrar o Kevin Lethas e diga a ele que não vou tolerar isso de novo. Esta é a última e única chance dele! \\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ele fez isso agora? Ele não recebeu a remessa? Esse é o trabalho de Lethas! Acabei de contratar o bastardo verde. Maldito preguiçoso. Vá encontrar Kevin Lethas e diga a ele que não vou tolerar isso de novo. Esta é sua última e única chance! \\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

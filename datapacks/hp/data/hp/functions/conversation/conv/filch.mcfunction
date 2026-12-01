@@ -36,7 +36,7 @@ tag @s[scores={convState=0},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"[{\"text\":\" Eu sou \"},{\"text\":\"Argus Filch\",\"color\":\"gold\",\"bold\":\"true\"},{\"text\":\", o zelador de Hogwarts.\\n\\n\\n\\n\\n\",\"color\":\"white\",\"bold\":\"false\"}]"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"[{\"text\":\" Eu sou \"},{\"text\":\"Argo Filch\",\"color\":\"gold\",\"bold\":\"true\"},{\"text\":\", o zelador de Hogwarts.\\n\\n\\n\\n\\n\",\"color\":\"white\",\"bold\":\"false\"}]"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -75,7 +75,7 @@ tag @s[scores={convState=1},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if score mirrorOfErised sharedQuests matches 1.. if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você trouxe o espelho de volta? Não? Então por que você ainda está aqui, seu ratinho sanguinário?\"}"}
+execute if score mirrorOfErised sharedQuests matches 1.. if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você trouxe o espelho de volta? Não? Então por que você ainda está aqui, seu ratinho sangrento?\"}"}
 execute if score mirrorOfErised sharedQuests matches ..0 if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" O que você quer?\\n\"}"}
 # execute if entity @s[tag=use] run tag @s add longHeader
 
@@ -86,16 +86,16 @@ execute if score mirrorOfErised sharedQuests matches ..0 if entity @s[tag=use] a
 execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"≤ Você é o zelador de Hogwarts? \"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=1}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 8
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=2}] run data merge entity @s {CustomName:"{\"text\":\"≤ Por que seu gato está sempre com você? \"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=2}] run data merge entity @s {CustomName:"{\"text\":\"≤ Por que sua gata está sempre com você? \"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=2}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 9
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=3}] run data merge entity @s {CustomName:"{\"text\":\"≤ Fale-me sobre Peeves?\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=3}] run data merge entity @s {CustomName:"{\"text\":\"≤ Conte-me sobre Pirraça?\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=3}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 10
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=4}] run data merge entity @s {CustomName:"{\"text\":\"≤ Fale-me sobre os gêmeos Weasley? \"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=4}] run data merge entity @s {CustomName:"{\"text\":\"≤ Conte-me sobre os gêmeos Weasley? \"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=4}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 11
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=5}] run data merge entity @s {CustomName:"{\"text\":\"≤ Você chegou a frequentar Hogwarts? \"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=5}] run data merge entity @s {CustomName:"{\"text\":\"≤ Você mesmo frequentou Hogwarts? \"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=5}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 12
 #-------------------------------
 execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=6}] run data merge entity @s {CustomName:"{\"text\":\"≤ Você gosta de trabalhar aqui? \"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
@@ -132,16 +132,16 @@ execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:
 ##### Conversation Options #####
 ################################
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"±ˈˈ Preciso de uma chave para a seção restrita.\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"±ˈˈ Preciso de uma chave para a seção restrita\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=1}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 4
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=2}] run data merge entity @s {CustomName:"{\"text\":\"±ˈˈ Preciso que você vá embora.\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=2}] run data merge entity @s {CustomName:"{\"text\":\"±ˈˈ Eu preciso que você saia\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=2}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 5
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=3}] run data merge entity @s {CustomName:"{\"text\":\"±ˈˈ Dumbledore precisa falar com você.\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=3}] run data merge entity @s {CustomName:"{\"text\":\"±ˈˈ Dumbledore precisa falar com você\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=3}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 6
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=4}] run data merge entity @s {CustomName:"{\"text\":\"±ˈˈ Fred e George estão aprontando alguma coisa.\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=4}] run data merge entity @s {CustomName:"{\"text\":\"±ˈˈ Fred e Jorge estão tramando algo\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=4}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 7
 #-------------------------------
 
@@ -166,7 +166,7 @@ tag @s[scores={convState=4},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" E agora? Acho que não. Você precisa de permissão para entrar na área restrita.\\n\\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" O que disse? Eu acho que não. Você precisa de permissão para entrar na seção restrita.\\n\\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -198,7 +198,7 @@ tag @s[scores={convState=5},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" O quê? Este é o meu escritório, você. Saia daqui! Juro, eles deviam ensinar a vocês, alunos, um pouco de respeito. Uma pena que tenham deixado os castigos antigos morrerem. Houve uma época em que a detenção significava ficar pendurado pelos polegares nas masmorras. Nossa, como sinto falta dos gritos deles. Ainda tenho as correntes no meu escritório.\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você o que? Este é meu escritório. Saia daqui! Eu juro, eles deveriam ensinar algum respeito a vocês, alunos. É uma pena que tenham deixado morrer os antigos castigos. Houve um tempo em que a detenção deixava você pendurado pelos polegares nas masmorras. Deus, sinto falta dos gritos deles. Ainda tenho as correntes no meu escritório.\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -230,7 +230,7 @@ tag @s[scores={convState=6},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Bobagem. Falei com ele há poucas horas. Além disso, ele normalmente não manda alunos me buscarem. Acho que ele sabe que eu não gosto de vocês. Acho que vocês estão tentando me distrair! Agora vão embora.\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Tolice. Falei com ele há apenas algumas horas. E mais do que isso, ele não costuma mandar alunos me buscar. Suponho que ele saiba que não gosto muito de você. Acredito que você esteja tentando me distrair! Agora saia.\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -262,7 +262,7 @@ tag @s[scores={convState=7},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ora, aqueles malditos, infernais, pestilentos imbecis! Preciso ir embora!\\n\\n\\n\\n\\n \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ora, esses idiotas malditos, infernais e pestilentos! Preciso ir!\\n\\n\\n\\n\\n \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -296,7 +296,7 @@ tag @s[scores={convState=8},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" E daí? Sou o zelador há quase trinta anos. No passado, também era responsável pela punição corporal até Alvo Dumbledore a proibir. "Grande homem", como o chamam. Bem, ele é muito leniente com vocês, alunos sanguinários, para o meu gosto. É a morte da disciplina, eu lhes digo! \\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Sim, e daí? Sou zelador há quase trinta anos. No passado, eu também era responsável pelos castigos corporais até que Alvo Dumbledore os proibiu. 'Grande homem', eles o chamam. Bem, ele é muito brando com vocês, malditos estudantes, para o meu gosto. É a morte da disciplina, é o que digo! \\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -328,7 +328,7 @@ tag @s[scores={convState=9},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" A Sra. Norris é meu segundo par de olhos. Ela me avisa de qualquer mau comportamento de vocês, seus idiotas, aqui em Hogwarts, quando está perambulando pelos corredores. Aliás, ela é tão impopular entre os alunos quanto eu, hah! Dizem que nos parecemos também. \\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Madame Nor-r-ra aqui é meu segundo par de olhos. Ela me alerta sobre o mau comportamento de qualquer um de vocês, idiotas, aqui em Hogwarts, quando ela vaga pelos corredores. Eu digo, ela é tão impopular entre os estudantes, hah! As pessoas dizem que também somos parecidos. \\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -361,7 +361,7 @@ tag @s[scores={convState=10},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Pirraça! Ele é o poltergeist de Hogwarts e meu inimigo declarado. Um espírito indestrutível do caos, ele é uma constante fonte de problemas para a escola e para mim, já que os únicos que parecem ser capazes de controlá-lo são o Barão Sangrento e Alvo Dumbledore. Em duas ocasiões, ele chegou a trancar a Sra. Norris dentro de uma armadura, da qual eu tive que resgatá-la.\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Pirraça! Ele é o poltergeist de Hogwarts e meu inimigo jurado. Um espírito indestrutível do caos, ele é uma dor constante para a escola e para mim, já que os únicos que parecem ser capazes de controlá-lo são o Barão Sangrento e Albus Dumbledore. Em duas ocasiões, ele chegou a trancar a Madame Nor-r-ra dentro de uma armadura, da qual tive que resgatá-la.\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -395,7 +395,7 @@ tag @s[scores={convState=11},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Os gêmeos Weasley! Ora, aqueles malditos, infernais, pestilentos! Eles têm sido quase tão ruins quanto o Pirraça desde o primeiro ano. Eu os castiguei muitas vezes durante seus anos em Hogwarts por suas travessuras, mas parece que nunca consigo expulsá-los.\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Os gêmeos Weasley! Ora, esses idiotas malditos, infernais e pestilentos! Eles têm sido quase tão ruins quanto Pirraça desde o primeiro ano. Eu os puni muitas vezes durante seus anos em Hogwarts, por serem problemáticos, mas parece que nunca consigo expulsá-los.\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -427,7 +427,7 @@ tag @s[scores={convState=12},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Que tipo de pergunta é essa? Eu... Pare de me incomodar, seu curioso idiota. \\n\\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Que tipo de pergunta é essa? Eu... Pare de me incomodar, seu idiota curioso. \\n\\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -459,7 +459,7 @@ tag @s[scores={convState=13},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Gosto de trabalhar aqui? Que pergunta boba! Como alguém poderia gostar de trabalhar num lugar assolado não só pelo poltergeist sangrento, Pirraça, mas também por duas criaturas idênticas com cabelos ruivos e pura maldade nos olhos? Qualquer lugar onde os gêmeos Weasley estejam não é um lugar onde eu 'goste' de trabalhar. Hum.\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Se eu gosto de trabalhar aqui? Que tipo de pergunta boba é essa? Como alguém poderia gostar de trabalhar em um lugar atormentado não apenas pelo poltergeist sangrento, Pirraça, mas também não por uma, mas por duas ameaças idênticas com cabelos de fogo e pura maldade nos olhos! Qualquer lugar onde os gêmeos Weasley estejam não é um lugar onde eu “goste” de trabalhar. Hum.\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -492,7 +492,7 @@ tag @s[scores={convState=14},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ajuda? Por acaso eu pareço precisar de ajuda? Sou perfeitamente capaz de detectar quando pirralhos como você estão aprontando. Continue, zombe de mim. Pode tentar, mas não vou cair nessa tão fácil. E agora, o que você está tramando? \\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ajuda? Pareço precisar de ajuda? Sou perfeitamente capaz de detectar quando pequenos idiotas como você estão pregando peças. Vá em frente, zombe de mim. Você pode tentar, mas não serei enganado tão facilmente. Agora, o que você está tramando? \\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -525,14 +525,14 @@ tag @s[scores={convState=15},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Dumbledore foi o responsável por essa falta de respeito. Se ao menos eu tivesse o poder de pendurá-lo pelos tornozelos aqui mesmo no meu escritório. \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Dumbledore causou essa falta de respeito. Se ao menos eu tivesse o poder de amarrar você pelos tornozelos aqui no meu escritório. \"}"}
 # execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
 ##### Conversation Options #####
 ################################
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"±ˈˈ Eu só quero ajudar. \"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"±ˈˈ Eu só quero ajudar \"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=1}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 16
 #-------------------------------
 execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=2}] run data merge entity @s {CustomName:"{\"text\":\" Deixa para lá \"}",Tags:["_____Return_____","_____click_____","convOption","i"]}
@@ -560,7 +560,7 @@ tag @s[scores={convState=16},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" "Quer ajudar"? Uma história comum. Saiba que sou perfeitamente capaz. Não preciso da ajuda de nenhum de vocês, suas criaturinhas imundas. \\n\\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" 'Quer ajudar'? Que conveniente. Quero que você saiba que sou bastante capaz. Não preciso da ajuda de nenhum de vocês, bastardos imundos. \\n\\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -592,7 +592,7 @@ tag @s[scores={convState=17},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" ... Por outro lado, não custa nada te colocar para trabalhar. Como punição, claro. Punição por essa brincadeira maldosa que você está claramente tentando me fazer. \\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" ... Por outro lado, não deve doer colocá-lo para trabalhar. Como punição, claro. Punição por essa pegadinha maldosa que você está claramente tentando pregar em mim. \\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -624,7 +624,7 @@ tag @s[scores={convState=18},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Yerse... Bem, deixe-me explicar o que você precisa fazer. Depois que Potter e o Professor Quirrell terminaram de aprontar nas câmaras de desafio subterrâneas alguns anos atrás, Dumbledore me encarregou de trazer o Espelho de Ojesed de volta ao seu devido lugar. \\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Vejamos... Agora, deixe-me explicar o que você precisará fazer. Depois que Potter e o Professor Quirrell terminaram de brincar nas câmaras subterrâneas de desafio alguns anos atrás, Dumbledore me encarregou de trazer de volta o Espelho de Ojesed ao seu devido lugar. \\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -655,7 +655,7 @@ tag @s[scores={convState=19},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Agora, passo essa tarefa para vocês. Só porque estou muito ocupado, entendem? Certamente não porque seja perigoso ou algo do tipo. Naturalmente, eu jamais pediria a qualquer um de vocês, alunos, algo que pudesse colocar suas vidas insignificantes em perigo. \\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Agora passo essa tarefa para você. Só porque estou muito ocupado, sabe. Certamente não porque seja perigoso ou algo assim. Naturalmente, eu nunca pediria nada a nenhum de vocês, estudantes, que pudesse colocar suas vidinhas imundas em qualquer tipo de perigo. \\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -686,14 +686,14 @@ tag @s[scores={convState=20},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Muito bem. Então vá em frente. Você deve entrar pela alçapão no corredor do terceiro andar. Por sorte, a criatura de Hagrid não está mais lá. Volte aqui quando terminar. \\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Muito bem. Vá em frente então. Você deve entrar pelo alçapão no corredor do terceiro andar. Para sua sorte, a criatura de Hagrid não está mais lá. Volte aqui quando terminar. \\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
 ##### Conversation Options #####
 ################################
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"±ˈˈ Eu vou \"}",Tags:["_____Return_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"±ˈˈ I will \"}",Tags:["_____Return_____","_____click_____","convOption","i"]}
 
 # Add quest
 #####
@@ -735,7 +735,7 @@ tag @s[scores={convState=21},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você trouxe o espelho de volta? Não? Então por que você ainda está aqui, seu ratinho miserável? Vá embora! \\n\\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você trouxe o espelho de volta? Não? Então por que você ainda está aqui, seu ratinho sangrento? Vá! \\n\\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -766,14 +766,14 @@ tag @s[scores={convState=22},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" O espelho voltou ao seu devido lugar? Ótimo. \\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" O espelho voltou ao seu devido lugar? Bom. \\n\"}"}
 # execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
 ##### Conversation Options #####
 ################################
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\" E quanto à minha recompensa? \"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\" E a minha recompensa? \"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=1}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 23
 #-------------------------------
 execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=2}] run data merge entity @s {CustomName:"{\"text\":\"≥ Adeus \"}",Tags:["_____Return_____","_____click_____","convOption","i"]}
@@ -802,7 +802,7 @@ tag @s[scores={convState=23},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Sua recompensa? Seu pirralho imundo... Isso foi um castigo, lembra?! Imagino que você fique esperando recompensas por cada pequena tarefa. Pois bem, não é bem assim! Agora vá embora, ou vai ficar de castigo. \\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Sua recompensa? Por que seu imundo... Isso foi um castigo, lembra!? Suponho que você sai por aí esperando recompensas por cada pequena tarefa. Bem, não é assim! Agora vá embora ou haverá detenção para você. \\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -836,7 +836,7 @@ tag @s[scores={convState=24},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ajuda? De você? Hah! Pergunte-me de novo mais tarde, quando você tiver aprendido um pouco mais de magia. \\n\\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ajuda? De você? Hah! Pergunte-me novamente mais tarde, quando tiver aprendido um pouco mais de magia. \\n\\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

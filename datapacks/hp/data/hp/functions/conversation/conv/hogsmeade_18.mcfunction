@@ -27,7 +27,7 @@ tag @s[scores={convState=0},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ouvi dizer que Dominic Maestro começou na música no Coral dos Sapos em Hogwarts. Acho até que ele ganhou um prêmio por isso enquanto estava lá. \\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ouvi dizer que Dominic Maestro começou na música no Coral de Sapos em Hogwarts. Acho até que ele ganhou um prêmio por isso, enquanto estava lá. \\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

@@ -27,7 +27,7 @@ tag @s[scores={convState=0},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Bem-vindos à Dervish e Banges. Instrumentos mágicos, equipamentos, engenhocas, bugigangas, aparelhos, aparatos. Se você está procurando por Banges, provavelmente o encontrará do lado de fora, atrás da loja. Mas não espere muita conversa: ele não é de falar muito. Principalmente com alunos de Hogwarts e pessoas que ele não conhece. Agora... \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Bem-vindo ao Dervixes e Bangues. Instrumentos mágicos, equipamentos, gadgets, aparelhos, eletrodomésticos, aparelhos. Se você estiver procurando por Bangues, deverá encontrá-lo do lado de fora, atrás da loja. Mas não espere muito em termos de conversa: ele não gosta de falar. Especialmente para estudantes de Hogwarts e pessoas que ele não conhece. Agora... \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -72,13 +72,13 @@ execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:
 ##### Conversation Options #####
 ################################
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"≡ Mostre-me o que você tem à venda.\"}",Tags:["_____buy_____","_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"≡ Mostre-me o que você tem à venda\"}",Tags:["_____buy_____","_____Normal_____","_____click_____","convOption","i"]}
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=2}] run data merge entity @s {CustomName:"{\"text\":\"≈ Tenho algo para lhe vender. \"}",Tags:["_____sell_____","_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=2}] run data merge entity @s {CustomName:"{\"text\":\"≈ Eu tenho algo para te vender \"}",Tags:["_____sell_____","_____Normal_____","_____click_____","convOption","i"]}
 #-------------------------------
 
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=3}] run data merge entity @s {CustomName:"{\"text\":\"≤ Gostaria de fazer uma pergunta.\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=3}] run data merge entity @s {CustomName:"{\"text\":\"≤ Eu gostaria de fazer uma pergunta\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=3}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 2
 #-------------------------------
 
@@ -107,7 +107,7 @@ tag @s[scores={convState=2},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Hm? \\n \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Hum? \\n \"}"}
 # execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -115,10 +115,10 @@ execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:
 ################################
 
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"≤ Fale-me sobre Hogsmeade.\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"≤ Conte-me sobre Hogsmeade\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=1}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 3
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=2}] run data merge entity @s {CustomName:"{\"text\":\"≤ Você e o Banges são os dois donos da loja?\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=2}] run data merge entity @s {CustomName:"{\"text\":\"≤ Você e Bangues administram a loja?\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=2}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 4
 #-------------------------------
 
@@ -147,7 +147,7 @@ tag @s[scores={convState=3},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Hogsmeade é uma vila pequena, mas com muitas lojas. Dito isso, existem poucos lojistas como nós, dispostos a comprar qualquer item que você tenha para vender. Mas é melhor ficar conosco. Aquela mulher lá na rua se dá bem com todo tipo de gente. \\n \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Hogsmeade é uma vila pequena, mas há muitas lojas. Dito isto, existem apenas alguns lojistas como nós, que estão dispostos a comprar quaisquer itens que você tenha para vender. Você deveria ficar conosco. Aquela mulher da rua convive com todo tipo de gente. \\n \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -181,7 +181,7 @@ tag @s[scores={convState=4},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Sim, nós fazemos isso. Nós nos mantemos unidos, ele e eu. E devemos nos manter unidos. Desde o fim da primeira guerra bruxa, sinto que somos os únicos bruxos de verdade aqui em Hogsmeade. Eles se tornaram fracos, todos eles. Até mesmo aqueles que antes simpatizavam com a nossa causa. \\n \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Nós fazemos isso. Ficamos juntos, ele e eu. E devemos ficar juntos. Desde o fim da primeira guerra bruxa, sinto que somos os únicos verdadeiros bruxos aqui em Hogsmeade. Eles ficaram frouxos, todos eles. Mesmo aqueles que antes simpatizavam com a nossa causa. \\n \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader	
 
 ###############################
@@ -214,7 +214,7 @@ tag @s[scores={convState=5},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Talvez eu devesse controlar minha língua. Isso tudo aconteceu há anos, lembre-se. É preciso ter mais cuidado com o que se diz hoje em dia. Mas digo-lhe: talvez eu não saia por aí pegando uma varinha em nome dos puro-sangues hoje em dia. Mas seria covarde aquele que não se mantivesse fiel aos seus ideais. \\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Agora talvez eu deva calar minha boca. Isso foi há muitos anos, veja bem. Você precisa ter mais cuidado com o que diz hoje em dia. Mas eu te digo: talvez eu não saia mais e pegue uma varinha em nome dos sangues puros. Mas seria um covarde quem não se apegasse aos seus ideais. \\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader	
 
 ###############################
@@ -247,7 +247,7 @@ tag @s[scores={convState=6},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Os trouxas e os mestiços não têm o direito de invadir o nosso mundo. Hogsmeade é uma vila bruxa. E deve continuar sendo. \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Os trouxas e sangues ruins não têm nada a ver com invadir nosso mundo. Hogsmeade é uma vila bruxa. Devia continuar sendo uma. \"}"}
 # execute if entity @s[tag=use] run tag @s add longHeader	
 
 ###############################
@@ -259,7 +259,7 @@ execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:
 execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\" Concordo \"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=1}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 7
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=2}] run data merge entity @s {CustomName:"{\"text\":\" Discordo. \"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=2}] run data merge entity @s {CustomName:"{\"text\":\" Eu não concordo \"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=2}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 8
 #-------------------------------
 
@@ -283,7 +283,7 @@ tag @s[scores={convState=7},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ótimo, então você enxerga através das mentiras que Dumbledore lhe ensinava em Hogwarts. Ele tinha tanto potencial. Ouvi dizer que era próximo de Grindelwald. Sei que não se deve elogiar esse nome, mas podemos falar a verdade aqui. \\n \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Bom, então você percebe as mentiras que Dumbledore lhe ensinaria em Hogwarts. Ele tinha tanto potencial. Ouvi dizer que ficava perto de Grindelwald. Agora eu sei que você não deveria elogiar esse nome, mas podemos falar honestamente aqui. \\n \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader	
 
 ################################
@@ -322,7 +322,7 @@ tag @s[scores={convState=8},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Bom, então você não é diferente de todos eles. Mas eu te digo, existem pessoas como Banges e eu por aí, esperando que algo aconteça. Algo está por vir. Acho que as coisas vão mudar por aqui. \\n\\n \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Bem. Você não é diferente de todos eles então. Mas estou lhe dizendo, há pessoas como Bangues e eu por aí, esperando que algo aconteça. Algo está chegando. Acho que as coisas vão mudar por aqui. \\n\\n \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader	
 
 ################################
@@ -368,13 +368,13 @@ execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:
 ##### Conversation Options #####
 ################################
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"≡ Mostre-me o que você tem à venda.\"}",Tags:["_____buy_____","_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"≡ Mostre-me o que você tem à venda\"}",Tags:["_____buy_____","_____Normal_____","_____click_____","convOption","i"]}
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=2}] run data merge entity @s {CustomName:"{\"text\":\"≈ Tenho algo para lhe vender. \"}",Tags:["_____sell_____","_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=2}] run data merge entity @s {CustomName:"{\"text\":\"≈ Eu tenho algo para te vender \"}",Tags:["_____sell_____","_____Normal_____","_____click_____","convOption","i"]}
 #-------------------------------
 
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=3}] run data merge entity @s {CustomName:"{\"text\":\"≤ Fale-me sobre Hogsmeade.\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=3}] run data merge entity @s {CustomName:"{\"text\":\"≤ Conte-me sobre Hogsmeade\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=3}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 10
 #-------------------------------
 
@@ -403,7 +403,7 @@ tag @s[scores={convState=10},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Hogsmeade é uma vila pequena, mas com muitas lojas. Dito isso, existem poucos lojistas como nós, dispostos a comprar qualquer item que você tenha para vender. Mas é melhor ficar conosco. Aquela mulher lá na rua se dá bem com todo tipo de gente. \\n \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Hogsmeade é uma vila pequena, mas há muitas lojas. Dito isto, existem apenas alguns lojistas como nós, que estão dispostos a comprar quaisquer itens que você tenha para vender. Você deveria ficar conosco. Aquela mulher da rua convive com todo tipo de gente. \\n \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ###############################

@@ -26,7 +26,7 @@ tag @s[scores={convState=0},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ouvi dizer que alguém colocou uma bomba de bosta na mesa do Professor Binns. Acho que acabou tendo um efeito contrário, já que ele é um fantasma e tudo mais. Ele foi o único que saiu completamente ileso. Mas mesmo assim, queria ter visto. \\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ouvi alguém colocou uma bomba de bosta na mesa do professor Binns. Acho que o tiro saiu pela culatra, visto que ele é um fantasma e tudo mais. Ele realmente foi o único que não foi afetado. Mas ainda assim, eu gostaria de ter visto. \\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

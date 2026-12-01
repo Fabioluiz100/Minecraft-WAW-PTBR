@@ -62,7 +62,7 @@ tag @s[scores={convState=1},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você precisa de alguma coisa? \\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você precisa de algo? \\n\"}"}
 # execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -71,7 +71,7 @@ execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:
 
 	
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"≤ Você é o Harry Potter?\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"≤ Você é Harry Potter?\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=1}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 2
 #-------------------------------
 execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=2}] run data merge entity @s {CustomName:"{\"text\":\"≤ O que você acha de Hogwarts?\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
@@ -107,7 +107,7 @@ tag @s[scores={convState=2},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Eu disse isso mesmo, não é? Foi um choque para mim quando descobri o que isso significa no mundo bruxo. Tento esquecer e simplesmente viver minha vida. Embora esquecer possa ser um pouco difícil, já que Voldemort tem o hábito de me confrontar com esse fato no final de cada ano. \\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Eu disse isso, certo? Foi um choque para mim quando aprendi o que isso significa no mundo bruxo. Tento esquecer e apenas viver minha vida. Embora esquecê-lo possa ser um pouco difícil, já que Voldemort adquiriu o hábito de me confrontar com esse fato no final de cada ano. \\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -139,7 +139,7 @@ tag @s[scores={convState=3},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" É maravilhoso. Este lugar é como meu primeiro lar de verdade. Eu cresci em uma família trouxa, sabe? E não era uma família muito amável, diga-se de passagem. Fiz meus primeiros amigos aqui em Hogwarts. \\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" É brilhante. Esta é como minha primeira casa de verdade. Eu cresci em uma família trouxa, você sabe. E não muito gentil. Fiz meus primeiros amigos aqui em Hogwarts. \\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -173,7 +173,7 @@ tag @s[scores={convState=4},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Sim, sou a apanhadora do time da Grifinória. Sou desde o meu primeiro ano — eu estava perseguindo o Malfoy quando ele roubou o Lembrador do Neville e saiu voando com ele. Também foi a minha primeira vez em uma vassoura. Achei que estava em apuros, mas acabou que não era nada disso. \\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Eu jogo. Sou o apanhador do time da Grifinória. Estou assim desde o meu primeiro ano - eu estava perseguindo Malfoy quando ele roubou o Lembrol de Neville e voou com ele. Foi minha primeira vez em uma vassoura também. Achei que estava em apuros, mas descobri que não era esse o caso. \\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

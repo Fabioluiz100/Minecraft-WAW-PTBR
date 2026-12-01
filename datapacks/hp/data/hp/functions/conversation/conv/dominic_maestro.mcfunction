@@ -61,7 +61,7 @@ tag @s[scores={convState=1},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Estudei música pelo mundo todo. Bem, na verdade, pela Grã-Bretanha. Alguns diriam que só se torna um bom músico com tempo e prática, mas gosto de me considerar uma espécie de prodígio. Cheguei até a ganhar um prêmio na época de Hogwarts. Eu fazia parte do Coral dos Sapos, sabe? \\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Estudei música em todo o mundo. Bem, tudo bem, na Grã-Bretanha. Alguns podem dizer que você só se torna um bom músico com tempo e prática, mas gosto de me considerar uma espécie de prodígio. Até ganhei um prêmio no meu tempo em Hogwarts. Eu fazia parte do Coral de Sapos, sabe. \\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

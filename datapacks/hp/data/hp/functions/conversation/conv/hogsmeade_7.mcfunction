@@ -27,7 +27,7 @@ tag @s[scores={convState=0},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Este livro está me dando todo tipo de ideia. Sinto-me pronto para fazer o impossível. Para alcançar o inalcançável. Para lidar com o inefável e ver se, afinal, não consigo dominá-lo. \\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Este livro está me dando todo tipo de ideias. Sinto-me pronto para fazer o que pode ser desfeito. Para alcançar o inalcançável. Para lidar com o inefável e ver se afinal não consigo efetuá-lo. \\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

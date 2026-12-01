@@ -27,7 +27,7 @@ tag @s[scores={convState=0},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" As vassouras são uma ótima maneira de se locomover por Hogwarts e Hogsmeade, então vou comprar uma. Ninguém na minha família gosta tanto de voar quanto eu. \\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Vassouras são uma ótima maneira de se locomover em Hogwarts e Hogsmeade, então vou comprar uma. Ninguém na minha família gosta de voar como eu. \\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

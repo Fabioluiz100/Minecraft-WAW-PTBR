@@ -27,14 +27,14 @@ tag @s[scores={convState=0},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"[{\"text\":\" Olá! Eu sou \"},{\"text\":\"Barliman Butterbur\",\"color\":\"gold\",\"bold\":\"true\"},{\"text\":\", o proprietário e gerente do The Wine Barrel Inn. Como posso ajudar?\",\"color\":\"white\",\"bold\":\"false\"}]"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"[{\"text\":\" Olá! Eu sou \"},{\"text\":\"Barliman Butterbur\",\"color\":\"gold\",\"bold\":\"true\"},{\"text\":\", o proprietário do The Wine Barrel Inn. Como posso ajudá-lo?\",\"color\":\"white\",\"bold\":\"false\"}]"}
 # execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
 ##### Conversation Options #####
 ################################
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"≡ Mostre-me o que você tem à venda.\"}",Tags:["_____buy_____","_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"≡ Mostre-me o que você tem à venda\"}",Tags:["_____buy_____","_____Normal_____","_____click_____","convOption","i"]}
 
 #-------------------------------
 execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=2}] run data merge entity @s {CustomName:"{\"text\":\"≥ Adeus\"}",Tags:["_____Return_____","_____click_____","convOption","i"]}
@@ -62,7 +62,7 @@ tag @s[scores={convState=1},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você deve ser novo por aqui. O Profeta Diário é um jornal bruxo. É a principal fonte de notícias para bruxas e bruxos britânicos e irlandeses. É um jornal mágico e, por meio de um Feitiço Proteano, pode mudar ao longo do dia, conforme as notícias mudam.\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você deve ser novo aqui. O Profeta Diário é um jornal mágico. É a principal fonte de notícias para bruxos e bruxas britânicos e irlandeses. É um jornal mágico e, por meio de um Feitiço Proteano, pode mudar ao longo do dia, conforme as notícias mudam.\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -93,7 +93,7 @@ tag @s[scores={convState=2},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" O Profeta Diário publica jornais desde 1743, o mesmo ano em que descreveu Gideon Flatworthy, líder de um grupo extremista anti-trouxas, como "menos um bruxo e mais um objeto preguiçoso semelhante a uma morsa que passa o dia deitado em uma almofada fedorenta e espera que as pessoas o admirem por isso".\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" O Profeta Diário produz artigos desde 1743, mesmo ano em que descreveu Gideon Flatworthy, chefe de um grupo extremista anti-trouxa, como 'menos um bruxo, mais um objeto preguiçoso parecido com uma morsa que fica deitado o dia todo em uma almofada fedorenta, e espera que as pessoas o admirem por isso'\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -124,7 +124,7 @@ tag @s[scores={convState=3},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Sim, claro. Você está sugerindo que o Ministério da Magia está nos dizendo o que escrever? Sim, admito que existem alguns laços com o Ministério, mas a ideia de que este jornal sacrificaria a integridade jornalística para agradar ao Ministério da Magia é absurda.\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Bem, sim, claro. Você está sugerindo que o Ministério da Magia está nos dizendo o que escrever? Sim, é certo que existem alguns laços com o Ministério, mas a ideia de que este jornal sacrificaria a integridade jornalística para apaziguar o Ministério da Magia é absurda.\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -155,7 +155,7 @@ tag @s[scores={convState=4},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Nada digno de nota. Existem algumas publicações menores, como o Pasquim, é claro. \\n\\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Nenhum para falar. Existem algumas publicações menores, como o Pasquim, é claro. \\n\\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

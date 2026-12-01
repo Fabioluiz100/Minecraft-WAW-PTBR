@@ -28,7 +28,7 @@ tag @s[scores={convState=0},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Olá. Sou monitor e posso ajudar com qualquer dúvida que você tenha.\\n\\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Olá. Sou monitor e posso ajudá-lo com qualquer dúvida que você possa ter.\\n\\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -59,7 +59,7 @@ tag @s[scores={convState=1},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"[{\"text\":\"Parabéns por ter sido selecionado(a) para a \"},{\"text\":\"Lufa-Lufa\",\"color\":\"gold\",\"bold\":\"true\"},{\"text\":\"! \\n\\n\\n\\n\\n\"}]"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"[{\"text\":\" Parabéns por ter sido selecionado para a \"},{\"text\":\"Lufa-Lufa\",\"color\":\"gold\",\"bold\":\"true\"},{\"text\":\"! \\n\\n\\n\\n\\n\"}]"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -92,7 +92,7 @@ tag @s[scores={convState=2},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Os alunos desta casa são conhecidos por serem trabalhadores, amigáveis, leais, honestos e bastante imparciais. Os Lufa-Lufas também costumam ser receptivos a todos, não são tão competitivos quanto as outras casas e são mais modestos em relação às suas conquistas.\\n \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Os alunos pertencentes a esta casa são conhecidos por serem trabalhadores, amigáveis, leais, honestos e bastante imparciais. Os Lufanos também costumam aceitar a todos, não são tão competitivos quanto as outras casas e são mais modestos quanto às suas realizações.\\n \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -123,7 +123,7 @@ tag @s[scores={convState=3},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Agora você está quase livre para explorar o castelo! Mas antes, preciso dizer algumas coisas. Sua primeira aula será de feitiços com o Professor Flitwick, que desbloqueará o feitiço "Lumos". Você pode ir até lá imediatamente ou explorar o castelo e seus arredores primeiro.\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você está quase livre para explorar o castelo agora! Primeiro, há algumas coisas que preciso dizer. Sua primeira lição é sobre encantos com o Professor Flitwick, que desbloqueará o feitiço 'Lumos'. Você pode ir até lá imediatamente ou explorar o castelo e seus terrenos primeiro.\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -153,7 +153,7 @@ tag @s[scores={convState=4},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você encontrará pessoas ao redor do castelo com missões para você. Elas terão um ícone ⁿ acima da cabeça para que você possa reconhecê-las. \\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você encontrará pessoas ao redor do castelo com missões para você. Eles terão um ícone ⁿ acima de suas cabeças para que você possa reconhecê-los. \\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -187,14 +187,14 @@ tag @s[scores={convState=5},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Boa sorte. Acho que Fred e Jorge Weasley querem falar com você. Você pode encontrá-los perto da mesa da Grifinória.\\n\\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Boa sorte agora. Acho que Fred e Jorge Weasley querem falar com você. Você pode encontrá-los na mesa da Grifinória.\\n\\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
 ##### Conversation Options #####
 ################################
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"±ˈˈ Eu vou encontrá-los. Obrigado.\"}",Tags:["_____Return_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"±ˈˈ Eu vou encontrá-los. Obrigado\"}",Tags:["_____Return_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=1}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState -1
 #-------------------------------
 
@@ -219,7 +219,7 @@ tag @s[scores={convState=6},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Eu sou o monitor da Lufa-Lufa! Você precisa falar com o monitor da sua própria casa.\\n\\n\\n\\n \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Eu sou o monitor da Lufa-Lufa! Você precisa falar com o prefeito da sua casa.\\n\\n\\n\\n \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -282,7 +282,7 @@ tag @s[scores={convState=8},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"[{\"text\":\" Olá. Meu nome é \"},{\"text\":\"Cedric Diggory\",\"color\":\"gold\",\"bold\":\"true\"},{\"text\":\".\\n\\n\\n\\n\\n\",\"color\":\"white\",\"bold\":\"false\"}]"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"[{\"text\":\" Olá. Meu nome é \"},{\"text\":\"Cedrico Diggory\",\"color\":\"gold\",\"bold\":\"true\"},{\"text\":\".\\n\\n\\n\\n\\n\",\"color\":\"white\",\"bold\":\"false\"}]"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -335,7 +335,7 @@ tag @s[scores={convState=9},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Sou um dos monitores da Casa Lufa-Lufa. Tentarei responder a todas as suas perguntas. Nós, da Lufa-Lufa, gostamos de ajudar a todos sempre que possível. \\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Eu sou um dos monitores da Casa Lufa-Lufa. Tentarei responder a quaisquer perguntas que você tenha. Nós, Lufanos, gostamos de ajudar qualquer pessoa tanto quanto podemos. \\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -372,7 +372,7 @@ tag @s[scores={convState=10},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Como posso ajudá-lo? \\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" How can I help you? \\n\"}"}
 # execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -380,7 +380,7 @@ execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:
 ################################
 
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"√  Preciso de indicações para chegar a algum lugar.\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"√  Preciso de instruções para algum lugar\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=1}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 18
 #-------------------------------
 execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=2}] run data merge entity @s {CustomName:"{\"text\":\"≤ Quais são as características da Casa Lufa-Lufa?\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
@@ -389,7 +389,7 @@ execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=2}] as @s[tag=
 execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=3}] run data merge entity @s {CustomName:"{\"text\":\"≤ Quem foi Helga Hufflepuff?\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=3}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 12
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=4}] run data merge entity @s {CustomName:"{\"text\":\"≤ O que é um aluno ou aluna-chefe?\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=4}] run data merge entity @s {CustomName:"{\"text\":\"≤ O que é um monitora-chefe ou monitor-chefe?\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=4}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 13
 #-------------------------------
 execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=5}] run data merge entity @s {CustomName:"{\"text\":\"≤ O que são monitores?\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
@@ -398,7 +398,7 @@ execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=5}] as @s[tag=
 execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=6}] run data merge entity @s {CustomName:"{\"text\":\"≤ Quem é o chefe da Casa Lufa-Lufa?\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=6}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 15
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=7}] run data merge entity @s {CustomName:"{\"text\":\"≤ Quem é o fantasma da casa Lufa-Lufa?\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=7}] run data merge entity @s {CustomName:"{\"text\":\"≤ Quem é o Fantasma da Casa da Lufa-Lufa?\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=7}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 16
 #-------------------------------
 execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=8}] run data merge entity @s {CustomName:"{\"text\":\"≥ Adeus\"}",Tags:["_____Return_____","_____click_____","convOption","i"]}
@@ -426,7 +426,7 @@ tag @s[scores={convState=11},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ame a todos, confie em poucos, não faça mal a ninguém. É o que eu gosto de dizer. Valorizamos dedicação, paciência, lealdade e jogo limpo. E não temos medo de trabalho árduo e árduo. Tentamos ser amigáveis ​​com todos e tendemos a ser mais imparciais do que os outros, embora essa seja uma decisão pessoal. Todos são bem-vindos na Lufa-Lufa. \\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ame a todos, confie em alguns, não faça mal a ninguém. Isso é o que eu gosto de dizer. Valorizamos dedicação, paciência, lealdade e jogo limpo. E não temos medo de labuta e trabalho duro. Tentamos ser amigáveis com qualquer pessoa e tendemos a ser mais imparciais do que os outros, embora isso caiba a eles decidirem. Todos são bem-vindos na Lufa-Lufa. \\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -458,7 +458,7 @@ tag @s[scores={convState=12},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Helga Hufflepuff foi uma das quatro fundadoras de Hogwarts. Ela era uma bruxa galesa que viveu no século X. Ela reuniu muitas pessoas de diferentes origens para construir Hogwarts. E você sabia que ela também tinha um dom para feitiços relacionados à culinária? Muitos dos pratos servidos no Salão Principal são baseados em suas receitas! \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Helga Hufflepuff foi uma dos quatro fundadores de Hogwarts. Ela era uma bruxa galesa e viveu no século X. Ela reuniu muitas pessoas de diferentes origens para construir Hogwarts. E você sabia que ela também tinha o dom de amuletos relacionados à comida? Muitos dos pratos servidos no Salão Principal são baseados em receitas dela! \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -491,7 +491,7 @@ tag @s[scores={convState=13},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" O(A) Chefe de Turma (ou Chefe de Aluno) é um(a) aluno(a) do sétimo ano que tem autoridade sobre os monitores. Todos os anos, o nosso Diretor elege um(a) Chefe de Turma e uma Chefe de Turma. Ambos lideram os monitores e, em muitos casos, todo o corpo discente. Eles também são um exemplo para todos de como um(a) aluno(a) ideal deve se comportar. \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Uma monitora-chefe ou monitor-chefe é um aluno do sétimo ano que tem autoridade sobre os monitores. A cada ano, nosso diretor seleciona um monitor-chefe e uma monitora-chefe. Ambos lideram os monitores e, em muitos casos, todo o corpo estudantil. Eles também são um exemplo para todos sobre como um aluno ideal deve se comportar. \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -523,7 +523,7 @@ tag @s[scores={convState=14},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Um monitor é um aluno que recebe autoridade e responsabilidades adicionais do chefe de turma e do diretor. Um aluno e uma aluna são escolhidos no quinto ano e continuam nessa função até o último ano. \\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Um monitor é um aluno que recebeu autoridade e responsabilidades extras do Chefe da Casa e do Diretor. Um aluno do sexo masculino e uma do sexo feminino são escolhidos no quinto ano e continuam nessa função até o último ano. \\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -555,7 +555,7 @@ tag @s[scores={convState=15},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" A professora Pomona Sprout, nossa professora de Herbologia. Sabia que ela decorou nossa sala comunal? Ela traz espécimes especiais e outras plantas interessantes das estufas de Herbologia para cá, para alegrar o ambiente. A Casa Lufa-Lufa é muito ligada à natureza e à terra, sabe? \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Professora Pomona Sprout, nossa professora de Herbologia. Você sabia que ela decorou nossa sala comunal? Ela traz espécimes especiais e outras plantas interessantes das estufas de herbologia daqui para alegrar as coisas. A Casa Lufa-Lufa é muito próxima da natureza e da terra, você sabe. \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -587,7 +587,7 @@ tag @s[scores={convState=16},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" O Frei Gordo. Seu nome verdadeiro é desconhecido para nós, e parece que ele mesmo o esqueceu. Ele ingressou no clero para ajudar os necessitados e doentes. Aparentemente, não foi discreto o suficiente com sua magia e acabou executado. Isso, porém, não parece ter afetado seu bom humor. Ele continua tão alegre como sempre. \\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" O Frei Gorducho. Seu nome verdadeiro é desconhecido para nós e parece que ele mesmo o esqueceu. Ele se juntou a um clero em sua vida para ajudar os necessitados e os doentes. Parece que ele não foi discreto o suficiente com sua magia e foi executado. Isso não parece ter arruinado seu humor. Ele está tão alegre como sempre. \\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -619,7 +619,7 @@ tag @s[scores={convState=18},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Para onde você precisa ir? \\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Onde você precisa ir? \\n\"}"}
 # execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -627,19 +627,19 @@ execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:
 ################################
 
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"Charms classroom\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"Sala de aula de feitiços\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=1}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 19
 #-------------------------------
 execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=2}] run data merge entity @s {CustomName:"{\"text\":\"Sala de aula de Defesa Contra as Artes das Trevas\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=2}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 20
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=3}] run data merge entity @s {CustomName:"{\"text\":\"Sala de aula de poções\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=3}] run data merge entity @s {CustomName:"{\"text\":\"Sala de aula de Poções\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=3}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 21
 #-------------------------------
 execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=4}] run data merge entity @s {CustomName:"{\"text\":\"Campos de treinamento\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=4}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 22
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=5}] run data merge entity @s {CustomName:"{\"text\":\"Aula de Herbologia\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=5}] run data merge entity @s {CustomName:"{\"text\":\"Sala de aula de Herbologia\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=5}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 23
 #-------------------------------
 execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=6}] run data merge entity @s {CustomName:"{\"text\":\"Transfiguração\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
@@ -671,7 +671,7 @@ tag @s[scores={convState=19},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" É fácil. Basta passar por aquela porta perto daquele aluno da Corvinal e virar à esquerda. Quando chegar ao final do corredor, vire à esquerda novamente, e a sala de aula de Feitiços é a primeira porta à sua esquerda. \\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Isso é fácil. Basta passar por aquela porta perto daquele aluno da Corvinal e virar à esquerda. Quando você chegar ao final do corredor, vire à esquerda novamente, e a sala de Feitiços será a primeira porta à sua esquerda. \\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -703,7 +703,7 @@ tag @s[scores={convState=20},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Fica bem longe daqui. Se você passar por aquela porta perto daquele aluno da Corvinal com os livros, vire à esquerda e depois à esquerda novamente quando chegar ao final do corredor. Depois, siga em frente pela portinha no final. Você pode ver a janela da sala de aula à sua direita, da ponte de madeira. É aquela curva lá em cima. \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Isso é bem longe daqui. Se você passar por aquela porta perto daquele aluno da Corvinal com os livros e virar à esquerda e depois à esquerda novamente quando chegar ao final do corredor. Em seguida, siga em frente pela pequena porta no final. Você pode ver a janela da sala de aula à direita da ponte de madeira. É aquele curvado no topo. \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -736,7 +736,7 @@ tag @s[scores={convState=21},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Fica lá embaixo, nas masmorras. Basta seguir o tapete e virar à direita no final. Pegue a segunda porta à sua esquerda e desça as escadas até o hall de entrada em frente às estufas. Procure uma escada que leva às masmorras à sua esquerda. Dali em diante, deve ser bem fácil. \\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Isso está nas masmorras. Basta seguir o tapete e virar à direita no final. Pegue a segunda porta à sua esquerda e desça as escadas até o hall de entrada em frente às estufas e procure uma escada que desce para as masmorras à sua esquerda. Deve ser bastante fácil a partir daí. \\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -768,7 +768,7 @@ tag @s[scores={convState=22},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Campo de treinamento? É só passar por aquela porta perto do aluno da Corvinal com os livros e virar à esquerda. Quando chegar a uma pequena escada em espiral, desça, e o campo de treinamento estará logo ali fora.\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Campos de treinamento? Basta passar por aquela porta perto do aluno da Corvinal com os livros e virar à esquerda. Quando você chegar a uma pequena escada em espiral, desça e os campos de treinamento estarão do lado de fora.\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -800,7 +800,7 @@ tag @s[scores={convState=23},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você quer dizer as estufas? É só passar por aquela porta perto do aluno da Corvinal com os livros e virar à esquerda. Quando chegar a uma pequena escada em espiral, desça e saia. Atravesse o prédio baixo que se projeta do castelo à sua direita e você chegou. A Professora Sprout deve estar dentro da estufa que fica no castelo. \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você quer dizer as estufas? Basta passar por aquela porta perto do aluno da Corvinal com os livros e virar à esquerda. Quando você chegar a uma pequena escada em espiral, desça e saia. Passe pelo prédio baixo que se estende para fora do castelo à sua direita e você estará lá. A Professora Sprout deve estar dentro da estufa embutida no castelo. \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -832,7 +832,7 @@ tag @s[scores={convState=24},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" É fácil. A Igreja da Transfiguração fica logo ali fora, do outro lado do Pátio da Transfiguração. Entre pela porta na pequena torre à esquerda e, em seguida, você encontrará a porta à direita. \\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Isso é fácil. A Transfiguração fica do lado de fora e do outro lado do Pátio da Transfiguração. Entre pela porta da pequena torre à esquerda, e deve ser pela porta à sua direita. \\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

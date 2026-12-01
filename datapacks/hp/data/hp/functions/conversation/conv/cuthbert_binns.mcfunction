@@ -63,7 +63,7 @@ tag @s[scores={convState=1},tag=triggerOption,tag=!drawOptions] add trg
 ##### Conversation Header ######
 ################################
 #===============================
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você tem alguma pergunta sobre a História da Magia? \\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você tem alguma dúvida sobre História da Magia? \\n\"}"}
 # execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -72,7 +72,7 @@ execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:
 #-------------------------------
 
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"≤ Fale-me sobre a História da Magia? \"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"≤ Conte-me sobre a História da Magia? \"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=1}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 2
 #-------------------------------
 execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=2}] run data merge entity @s {CustomName:"{\"text\":\"≤ Há quanto tempo você leciona em Hogwarts? \"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
@@ -106,7 +106,7 @@ tag @s[scores={convState=2},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Muito bem. História da Magia é uma disciplina fundamental ensinada aqui na Escola de Magia e Bruxaria de Hogwarts. É, claro, o estudo da história da magia. História. Rebeliões de goblins, guerras de gigantes. Fatos, não mitos e lendas. É também uma das disciplinas em que a magia praticamente não é necessária. Não precisa de varinha; pergaminho e pena servem perfeitamente. \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Muito bem. História da Magia é uma aula básica e matéria ensinada aqui na Escola de Magia e Bruxaria de Hogwarts. É, claro, o estudo da história mágica. História. Rebeliões de duendes, guerras gigantescas. Fatos, não mitos e lendas. É também uma das aulas onde a magia praticamente não é necessária. Não há necessidade de varinha; pergaminho e pena servirão bem. \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -137,7 +137,7 @@ tag @s[scores={convState=3},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ah, muito tempo mesmo. Lecionei a vida toda e continuo lecionando até a minha morte. Morri enquanto dormia na sala dos professores, então estava no lugar certo. Simplesmente me levantei e continuei. \\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ah, muito tempo, na verdade. Ensinei toda a minha vida e tenho ensinado desde a minha morte. Eu morri enquanto dormia na sala dos professores, então eu estava no lugar certo. Eu simplesmente me levantei e continuei. \\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -168,7 +168,7 @@ tag @s[scores={convState=4},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Será? Meu Deus. \\n\\n\\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Eu sou? Deus do céu. \\n\\n\\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -199,7 +199,7 @@ tag @s[scores={convState=5},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Tenho quase certeza de que dei uma olhada rápida em um documento que detalhava algo parecido enquanto pesquisava sobre a rebelião dos goblins de 1612. Acho que estava na seção restrita. \\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Tenho certeza de que folheei um documento detalhando algo assim enquanto lia sobre a rebelião dos goblins de 1612. Acho que estava na seção restrita. \\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

@@ -27,14 +27,14 @@ tag @s[scores={convState=0},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Olá, querido amigo! Me chamam de Frei Gordo. Sou o fantasma da Lufa-Lufa. \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Olá querido amigo! Eles me chamam de Frei Gorducho. Eu sou o fantasma da Lufa-Lufa. \"}"}
 # execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
 ##### Conversation Options #####
 ################################
 #-------------------------------
-execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"≤ Você era da Lufa-Lufa? \"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=1}] run data merge entity @s {CustomName:"{\"text\":\"≤ Você estava na Lufa-Lufa? \"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=trg] as @e[type=armor_stand,limit=1,scores={con=1}] as @s[tag=convSelected] as @p[tag=activePlayer,scores={tmp=0}] store success score @s tmp run scoreboard players set @s convState 1
 #-------------------------------
 execute as @s[tag=use] as @e[type=armor_stand,limit=1,scores={con=2}] run data merge entity @s {CustomName:"{\"text\":\"≤ Como você morreu? \"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
@@ -67,7 +67,7 @@ tag @s[scores={convState=1},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Sim! Eu fui aluna da própria Helga Hufflepuff, sabia? É uma casa excelente, a Hufflepuff. Cheia de pessoas gentis, atenciosas e que sabem perdoar. \\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" De fato! Fui ensinado pela própria Helga Hufflepuff, você sabe. É uma bela casa, Lufa-Lufa. Cheio de pessoas gentis, atenciosas e misericordiosas. \\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -99,7 +99,7 @@ tag @s[scores={convState=2},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" A gloomy question that deserves a cheery answer. It was a most silly turn of events, you see. After my time at Hogwarts I joined the clergy and spent my life begging in the name of charity. \\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Uma pergunta sombria que merece uma resposta alegre. Foi uma reviravolta muito tola, entende? Após meu período em Hogwarts, entrei para o clero e passei minha vida mendigando em nome da caridade. \\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -131,7 +131,7 @@ tag @s[scores={convState=3},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Some have remarked that my kindness was my undoing. I was executed when senior churchmen grew suspicious of my ability to cure the pox merely by poking peasants with a 'stick', as well as my habit of pulling rabbits out of the communion cup. \\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Alguns comentaram que minha gentileza foi minha ruína. Fui executado quando os clérigos mais antigos começaram a suspeitar da minha capacidade de curar a varíola simplesmente cutucando os camponeses com um “pau”, bem como do meu hábito de tirar coelhos da taça de comunhão. \\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -163,7 +163,7 @@ tag @s[scores={convState=4},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Pareceu-me certo voltar a Hogwarts depois de ter retornado como fantasma. Tenho algumas das minhas memórias mais felizes aqui, e também tenho algumas das mais felizes na morte. Tornei-me o fantasma da casa, claro, e estou bastante contente em passar minha eternidade dentro dos muros do castelo, entre os outros fantasmas de Hogwarts. \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Parecia certo voltar para Hogwarts depois de voltar como um fantasma. Tive algumas das minhas lembranças mais alegres da vida aqui, e também tive algumas das mais alegres da morte aqui. Eu me tornei o fantasma da casa, é claro, e estou bastante satisfeito em passar minha vida após a morte dentro das muralhas do castelo, entre os outros fantasmas de Hogwarts. \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
