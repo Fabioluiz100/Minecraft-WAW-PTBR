@@ -1,5 +1,5 @@
 ##############################################
-# A Sala Precisa
+# The Room of Requirement
 ##############################################
 scoreboard players set @s questID 44
 scoreboard players operation @s questState = theRoomOfRequirement sharedQuests
