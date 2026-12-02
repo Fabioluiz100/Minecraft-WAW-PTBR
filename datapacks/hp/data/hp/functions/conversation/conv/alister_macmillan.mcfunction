@@ -67,7 +67,7 @@ tag @s[scores={convState=1},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" As corujas não são criaturas mágicas da mesma forma que os pelúcios ou os pássaros-trovão. Eles são bem conhecidos pelos trouxas. Mas bruxas e bruxos possuem uma habilidade única de se comunicar com as corujas, o que significa que as corujas têm muitas funções no mundo bruxo. Cartas, pacotes e bugios são entregues por corujas. \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" As corujas não são criaturas mágicas da mesma forma que os pelúcios ou os pássaros-trovão. Eles são bem conhecidos pelos trouxas. Mas bruxas e bruxos possuem uma habilidade única de se comunicar com as corujas, o que significa que as corujas têm muitas funções no mundo bruxo. Cartas, pacotes e berradores são entregues por corujas. \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -129,7 +129,7 @@ tag @s[scores={convState=3},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" As corujas entregam cartas, jornais, encomendas, pacotes e até bugios. Na verdade, as corujas são empregadas por bruxos e bruxas a tal ponto que quase todas as corujas na Grã-Bretanha são propriedade dos Correios ou de bruxos e bruxas individuais. \\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" As corujas entregam cartas, jornais, encomendas, pacotes e até berradores. Na verdade, as corujas são empregadas por bruxos e bruxas a tal ponto que quase todas as corujas na Grã-Bretanha são propriedade dos Correios ou de bruxos e bruxas individuais. \\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

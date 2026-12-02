@@ -413,7 +413,7 @@ tag @s[scores={convState=11},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Eu mesma frequentei Hogwarts quando tinha a sua idade. Fui selecionada para a Grifinória. Fiz grandes amigos com meus colegas grifinórios Sirius Black, James Potter e Peter Pettigrew. Eles me aceitaram muito bem. \\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Eu mesmo frequentei Hogwarts quando tinha a sua idade. Fui selecionado para a Grifinória. Fiz grandes amigos com meus colegas grifinórios Sirius Black, James Potter e Peter Pettigrew. Eles me aceitaram muito bem. \\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -577,7 +577,7 @@ tag @s[scores={convState=16},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Agora, há outra coisa que você poderia fazer para ajudar. Adequada para alguém como você; parece que você tem talento para isso. Por acaso, sei que a famosa historiadora Bathilda Bagshot está no meio de sua pesquisa para um novo livro. Não me surpreenderia se ela pudesse usar sua ajuda. Vá falar com ela e diga que eu a enviei. Você a encontrará em Godric's Hollow. \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Agora, há outra coisa que você poderia fazer para ajudar. Adequada para alguém como você; parece que você tem talento para isso. Por acaso, sei que a famosa historiadora Bathilda Bagshot está no meio de sua pesquisa para um novo livro. Não me surpreenderia se ela pudesse usar sua ajuda. Vá falar com ela e diga que eu a enviei. Você a encontrará em Vale de Godric. \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -1531,7 +1531,7 @@ tag @s[scores={convState=43},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################									
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"[{\"text\":\" Which form do you feel your Patronus would take? \\n\"},{\"text\":\" (Você poderá alterar isso mais tarde.)\",\"color\":\"dark_gray\",\"bold\":\"false\"}]"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"[{\"text\":\" Que forma você acha que seu Patrono assumiria? \\n\"},{\"text\":\" (Você poderá alterar isso mais tarde.)\",\"color\":\"dark_gray\",\"bold\":\"false\"}]"}
 # # execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

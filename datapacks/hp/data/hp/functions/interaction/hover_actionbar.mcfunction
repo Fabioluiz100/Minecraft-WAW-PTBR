@@ -26,7 +26,7 @@ execute unless score confirmingPensiveMemoryID global matches 0 if entity @s[tag
 execute if entity @s[tag=hogwartsLetter] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar,tag=!flyingBroom] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para inspecionar a carta","color":"gold"}]
 
 # Diagon Alley
-execute if entity @s[tag=diagonAlleyBrick] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" bater no tijolo","color":"gold"}]
+execute if entity @s[tag=diagonAlleyBrick] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para para bater no tijolo","color":"gold"}]
 execute if entity @s[tag=diagonAlleyBrick] as @p[tag=activePlayer,tag=hasPressedF] run function hp:misc/diagon_alley_door/startup_open
 execute as @s[tag=diagonAlleyBrick] if entity @p[tag=activePlayer,tag=hasPressedF] run data merge entity @s {Glowing:0b}
 execute as @s[tag=diagonAlleyBrick] if entity @p[tag=activePlayer,tag=hasPressedF] run tag @s remove interactable
@@ -36,7 +36,7 @@ execute if entity @s[tag=diagonAlleyBrick] as @p[tag=activePlayer,tag=hasPressed
 execute if entity @s[tag=wandBox] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para coletar","color":"gold"}]
 
 # Crate
-execute if entity @s[tag=crate] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para pesquisar","color":"gold"}]
+execute if entity @s[tag=crate] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para vasculhar","color":"gold"}]
 
 # Notice Board
 execute if entity @s[tag=noticeBoard] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para pendurar o folheto","color":"gold"}]
@@ -49,16 +49,16 @@ execute if entity @s[tag=pickUp] as @p[tag=activePlayer,scores={pickUpTimer=0},t
 execute if entity @s[tag=pickUp,tag=!questCollectable] as @p[tag=activePlayer,tag=hasPressedF] run function hp:inventory/pick_up_item
 
 # Turning Pillar
-execute if entity @s[tag=turningPillar,tag=!rotatingPillar] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para girar pilar","color":"gold"}]
+execute if entity @s[tag=turningPillar,tag=!rotatingPillar] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para girar o pilar","color":"gold"}]
 execute as @s[tag=turningPillar,tag=!rotatingPillar] if entity @p[tag=activePlayer,tag=hasPressedF] run function hp:misc/rotate_pillar
 
 # Mana Well
-execute if entity @s[tag=manaWell] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para restaurar a Magicka","color":"gold"}]
+execute if entity @s[tag=manaWell] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para restaurar a magia","color":"gold"}]
 execute if entity @s[tag=manaWell,tag=!rotatingPillar] as @p[tag=activePlayer,tag=hasPressedF] unless score @s manaAmount = @s maxManaAmount run function hp:misc/mana_well
 
 # Broom
-execute if entity @s[tag=broomVisual,tag=!spellChallengeBroom] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar,tag=!flyingBroom] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","color":"white"},{"text":" Para atender. Pressione ","color":"gold"},{"text":"⌠","color":"white"},{"text":" para andar a cavalo.","color":"gold"}]
-execute if entity @s[tag=broomVisual,tag=spellChallengeBroom] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar,tag=!flyingBroom] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌠","color":"white"},{"text":" para andar a cavalo.","color":"gold"}]
+execute if entity @s[tag=broomVisual,tag=!spellChallengeBroom] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar,tag=!flyingBroom] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","color":"white"},{"text":" para pegar a vassoura. Pressione ","color":"gold"},{"text":"⌠","color":"white"},{"text":" para montar.","color":"gold"}]
+execute if entity @s[tag=broomVisual,tag=spellChallengeBroom] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar,tag=!flyingBroom] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌠","color":"white"},{"text":" para montar.","color":"gold"}]
 execute as @s[tag=broomVisual,tag=!spellChallengeBroom] if entity @p[tag=activePlayer,tag=hasPressedF,tag=!flyingBroom] run function hp:items/pick_up_broom
 
 # Ear muffs
@@ -66,11 +66,11 @@ execute if entity @s[tag=earmuffs] as @p[tag=activePlayer,scores={pickUpTimer=0}
 execute if entity @s[tag=earmuffs] as @p[tag=activePlayer,tag=hasPressedF,tag=!flyingBroom] run tag @s add earmuffs
 
 # Snake Chain
-execute if entity @s[tag=snakeChain] unless score @s animTest matches 1.. as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" puxar a corrente","color":"gold"}]
+execute if entity @s[tag=snakeChain] unless score @s animTest matches 1.. as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para para puxar a corrente","color":"gold"}]
 execute as @s[tag=snakeChain] unless score @s animTest matches 1.. if entity @p[tag=activePlayer,tag=hasPressedF] run scoreboard players set @s animTest 12
 
 # Lever
-execute if entity @s[tag=lever] unless score @s animTest matches 1.. as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" puxar a alavanca","color":"gold"}]
+execute if entity @s[tag=lever] unless score @s animTest matches 1.. as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para para puxar a alavanca","color":"gold"}]
 execute as @s[tag=lever] unless score @s animTest matches 1.. if entity @p[tag=activePlayer,tag=hasPressedF] run scoreboard players set @s animTest 7
 
 # Riddle door
@@ -83,7 +83,7 @@ execute if entity @s[tag=convNPC,tag=scroll] as @p[tag=activePlayer,scores={pick
 execute if entity @s[tag=convNPC,tag=clue] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar,tag=!flyingBroom] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para ler a pista","color":"gold"}]
 
 # Demiguise
-execute if entity @s[tag=demiguise] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar,tag=!flyingBroom] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" É um impasse.","color":"gold"}]
+execute if entity @s[tag=demiguise] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar,tag=!flyingBroom] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para se aproximar.","color":"gold"}]
 
 # Snowman
 execute if entity @s[tag=snowman] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar,tag=!flyingBroom] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para completar o boneco de neve","color":"gold"}]
@@ -99,7 +99,7 @@ execute if entity @s[tag=riddlePotion] if entity @p[tag=activePlayer,tag=hasPres
 
 # Locked door
 execute if entity @s[tag=keyLockedDoor,tag=locked] as @p[tag=activePlayer,scores={pickUpTimer=0,keys=0},tag=!cutsceneOverrideActionbar] store success score @s tmp run title @s actionbar ["",{"text":"Você precisa de uma chave para abrir esta porta!","bold":false,"color":"red"}]
-execute if entity @s[tag=keyLockedDoor,tag=locked] as @p[tag=activePlayer,scores={pickUpTimer=0,keys=1..},tag=!cutsceneOverrideActionbar] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" Para usar uma chave para destrancar a porta. Você tem ","color":"gold"},{"score":{"name":"@s","objective":"keys"},"bold":true,"color":"white"},{"text":" keys.","color":"gold"}]
+execute if entity @s[tag=keyLockedDoor,tag=locked] as @p[tag=activePlayer,scores={pickUpTimer=0,keys=1..},tag=!cutsceneOverrideActionbar] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para usar uma chave e destrancar a porta. Você tem ","color":"gold"},{"score":{"name":"@s","objective":"keys"},"bold":true,"color":"white"},{"text":" chaves.","color":"gold"}]
 execute if entity @s[tag=keyLockedDoor,tag=locked] if entity @p[tag=activePlayer,scores={keys=1..},tag=hasPressedF] at @s run function hp:misc/open_locked_door
 
 # Radio
@@ -114,12 +114,12 @@ execute as @s[tag=gramophone] if entity @p[tag=activePlayer,tag=hasPressedF] run
 
 
 # Ministry Phonebooth
-execute if score ministryPhoneBoothCutsceneIsGoing global matches 0 if entity @s[tag=ministryPhoneBooth] as @p[tag=hasCompletedSortingCeremony,tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar,tag=!flyingBroom] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" viajar até o Ministério da Magia","color":"gold"}]
+execute if score ministryPhoneBoothCutsceneIsGoing global matches 0 if entity @s[tag=ministryPhoneBooth] as @p[tag=hasCompletedSortingCeremony,tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar,tag=!flyingBroom] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para para viajar até o Ministério da Magia","color":"gold"}]
 execute if score ministryPhoneBoothCutsceneIsGoing global matches 0 if entity @s[tag=ministryPhoneBooth] as @p[tag=hasCompletedSortingCeremony,tag=activePlayer,tag=hasPressedF,tag=!flyingBroom] run scoreboard players set @s cutSceneID 39
 execute if score ministryPhoneBoothCutsceneIsGoing global matches 0 if entity @s[tag=ministryPhoneBooth] as @p[tag=hasCompletedSortingCeremony,tag=activePlayer,tag=hasPressedF,tag=!flyingBroom] run function hp:cutscenes/init_cutscene
 
 # Grimmauld Place exit
-execute if entity @s[tag=grimmauldPlaceExit] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar,tag=!flyingBroom] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para sair do Grimmauld Place 12","color":"gold"}]
+execute if entity @s[tag=grimmauldPlaceExit] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar,tag=!flyingBroom] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para sair do Largo Grimmauld, 12","color":"gold"}]
 execute if entity @s[tag=grimmauldPlaceExit] as @p[tag=activePlayer,tag=hasPressedF,tag=!flyingBroom] run scoreboard players set @s cutSceneID 46
 execute if entity @s[tag=grimmauldPlaceExit] as @p[tag=activePlayer,tag=hasPressedF,tag=!flyingBroom] run function hp:cutscenes/init_cutscene
 
@@ -142,7 +142,7 @@ execute if entity @s[tag=GryffindorPainting] as @p[tag=activePlayer,tag=hasPress
 execute if score undergroundLibraryEntranceDirection global matches 0 if entity @s[tag=undergroundLibraryEntrance] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para abrir","color":"gold"}]
 
 # Mirror of Erised
-execute if score mirrorOfErisedLocation global matches 1 if entity @s[tag=mirrorOfErised] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para se deslocar para o local adequado","color":"gold"}]
+execute if score mirrorOfErisedLocation global matches 1 if entity @s[tag=mirrorOfErised] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para colocar no lugar certo","color":"gold"}]
 
 # Quest Lock
 execute if entity @s[tag=questLock] as @p[tag=activePlayer,scores={pickUpTimer=0},tag=!cutsceneOverrideActionbar] store success score @s tmp run title @s actionbar ["",{"text":"Pressione ","color":"gold"},{"text":"⌡","bold":false,"color":"white"},{"text":" para desbloquear","color":"gold"}]

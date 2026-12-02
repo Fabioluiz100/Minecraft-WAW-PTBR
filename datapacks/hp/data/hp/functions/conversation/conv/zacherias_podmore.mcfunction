@@ -61,7 +61,7 @@ tag @s[scores={convState=1},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Temos tudo. Excursões de vassoura para Cork, Antuérpia, Helsínquia, Gotemburgo, Bratislava e Edimburgo. Não? Que tal visitar antigos cemitérios de bruxos acompanhado por mestres eruditos em história da magia? Se você estiver indo para o oeste, auxiliamos com os pedidos de permissão para varinhas – somos agentes autorizados pela MACUSA. Também fazemos excursões de Aparatação: experimente o estilo de vida trouxa por toda a Grã-Bretanha. \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Temos tudo. Excursões de vassoura para Cork, Antuérpia, Helsinque, Gotemburgo, Bratislava e Edimburgo. Não? Que tal visitar antigos cemitérios de bruxos acompanhado por mestres eruditos em história da magia? Se você estiver indo para o oeste, auxiliamos com os pedidos de permissão para varinhas – somos agentes autorizados pela MACUSA. Também fazemos excursões de Aparatação: experimente o estilo de vida trouxa por toda a Grã-Bretanha. \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

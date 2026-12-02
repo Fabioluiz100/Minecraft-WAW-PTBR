@@ -229,7 +229,7 @@ tag @s[scores={convState=5},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" A loja de doces Honeydukes é genial. Pirulitos efervescentes, balas de gelatina em formato de lesma e pirulitos ácidos. O Fred me deu um desses quando eu tinha sete anos – queimou minha língua inteira. Mas nada supera a loja de artigos de brincadeira Zonko's. Nunca tive a oportunidade de ir à Casa dos Gritos, no entanto. Você sabia que é o prédio mais assombrado da Grã-Bretanha? \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" A loja de doces Dedosdemel é genial. Pirulitos efervescentes, balas de gelatina em formato de lesma e pirulitos ácidos. O Fred me deu um desses quando eu tinha sete anos – queimou minha língua inteira. Mas nada supera a loja de artigos de brincadeira do Zonko. Nunca tive a oportunidade de ir à Casa dos Gritos, no entanto. Você sabia que é o prédio mais assombrado da Grã-Bretanha? \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

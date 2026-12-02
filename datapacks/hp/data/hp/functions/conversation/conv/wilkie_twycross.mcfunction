@@ -27,7 +27,7 @@ tag @s[scores={convState=0},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Bom dia. Sou o instrutor de Aparições do Ministério. Presumo que você esteja aqui para o curso de Aparições? Tem interesse em aprender a Aparatar?\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Bom dia. Sou o instrutor de Aparatação do Ministério. Presumo que você esteja aqui para o curso de Aparatação? Tem interesse em aprender a Aparatar?\"}"}
 # execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -809,7 +809,7 @@ tag @s[scores={convState=24},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você parece muito jovem para fazer o curso de Aparições. O que você está fazendo no meu escritório? \\n\\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você parece muito jovem para fazer o curso de Aparatação. O que você está fazendo no meu escritório? \\n\\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

@@ -45,7 +45,7 @@ execute if entity @s[scores={fastTravelID=43}] run title @s subtitle {"text":"Es
 execute if entity @s[scores={fastTravelID=44}] run title @s subtitle {"text":"Big Ben","bold":true,"color":"gold"}
 execute if entity @s[scores={fastTravelID=45}] run title @s subtitle {"text":"London Eye","bold":true,"color":"gold"}
 execute if entity @s[scores={fastTravelID=46}] run title @s subtitle {"text":"Largo Grimmauld","bold":true,"color":"gold"}
-execute if entity @s[scores={fastTravelID=47}] run title @s subtitle {"text":"Godric's Hollow","bold":true,"color":"gold"}
+execute if entity @s[scores={fastTravelID=47}] run title @s subtitle {"text":"Vale de Godric","bold":true,"color":"gold"}
 
 execute if entity @s[scores={fastTravelID=48}] run title @s subtitle {"text":"Plataforma Nove e Três Quartos","bold":true,"color":"gold"}
 execute if entity @s[scores={fastTravelID=49}] run title @s subtitle {"text":"Beco Diagonal","bold":true,"color":"gold"}

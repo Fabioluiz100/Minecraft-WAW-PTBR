@@ -412,7 +412,7 @@ tag @s[scores={convState=11},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" As corujas não são criaturas mágicas e são bem conhecidas dos trouxas, mas bruxos e bruxas possuem a habilidade de se comunicar com as corujas, o que os trouxas não têm. As corujas têm uma afinidade natural com a magia, ao contrário dos porcos, que não são nada mágicos. As corujas têm muitas funções no mundo bruxo. Cartas, pacotes e bugios são entregues por corujas. \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" As corujas não são criaturas mágicas e são bem conhecidas dos trouxas, mas bruxos e bruxas possuem a habilidade de se comunicar com as corujas, o que os trouxas não têm. As corujas têm uma afinidade natural com a magia, ao contrário dos porcos, que não são nada mágicos. As corujas têm muitas funções no mundo bruxo. Cartas, pacotes e berradores são entregues por corujas. \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -473,7 +473,7 @@ tag @s[scores={convState=13},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Embora os coelhos frequentemente apareçam nas representações de magia dos trouxas, sendo removidos dos chapéus, os coelhos são completamente anti-mágicos. Dito isto, os coelhos ainda são um animal de estimação popular entre bruxas e bruxos. Muitos amuletos do Patrono de bruxos e bruxas assumem a forma corpórea de um coelho. \\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Embora os coelhos frequentemente apareçam nas representações de magia dos trouxas, sendo removidos dos chapéus, os coelhos são completamente anti-mágicos. Dito isto, os coelhos ainda são um animal de estimação popular entre bruxas e bruxos. Muitos feitiços do Patrono de bruxos e bruxas assumem a forma corpórea de um coelho. \\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

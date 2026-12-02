@@ -97,7 +97,7 @@ tag @s[scores={convState=2},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Muito obrigada! Espero que você o encontre. Talvez você possa perguntar por aí e ver se alguém o viu. \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Muito obrigado! Espero que você o encontre. Talvez você possa perguntar por aí e ver se alguém o viu. \"}"}
 # execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -199,7 +199,7 @@ tag @s[scores={convState=4},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ah! Você o encontrou! Muito obrigada. Eu perco coisas o tempo todo.\\n\\n\\n\\n \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ah! Você o encontrou! Muito obrigado. Eu perco coisas o tempo todo.\\n\\n\\n\\n \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -337,7 +337,7 @@ tag @s[scores={convState=8},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Muito obrigada! Espero que você o encontre. Talvez você possa perguntar por aí e ver se alguém o viu. \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Muito obrigado! Espero que você o encontre. Talvez você possa perguntar por aí e ver se alguém o viu. \"}"}
 # execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -438,7 +438,7 @@ tag @s[scores={convState=10},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Muito obrigada! Espero que você o encontre. Talvez você possa perguntar por aí e ver se alguém o viu. \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Muito obrigado! Espero que você o encontre. Talvez você possa perguntar por aí e ver se alguém o viu. \"}"}
 # execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -552,7 +552,7 @@ tag @s[scores={convState=12},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Muito obrigada! Espero que você o encontre. Talvez você possa perguntar por aí e ver se alguém o viu. \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Muito obrigado! Espero que você o encontre. Talvez você possa perguntar por aí e ver se alguém o viu. \"}"}
 # execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -666,7 +666,7 @@ tag @s[scores={convState=14},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Muito obrigada! Espero que você o encontre. Talvez você possa perguntar por aí e ver se alguém o viu. \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Muito obrigado! Espero que você o encontre. Talvez você possa perguntar por aí e ver se alguém o viu. \"}"}
 # execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -768,7 +768,7 @@ tag @s[scores={convState=16},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Thanks a lot! I hope you find him. Maybe you can ask around, and hear if anyone has seen him. \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Muito obrigado! Espero que você o encontre. Talvez você possa perguntar por aí e ver se alguém o viu. \"}"}
 # execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -863,7 +863,7 @@ tag @s[scores={convState=17},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ah! Você o encontrou! Muito obrigada. Eu perco coisas o tempo todo.\\n\\n\\n\\n \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ah! Você o encontrou! Muito obrigado. Eu perco coisas o tempo todo.\\n\\n\\n\\n \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -896,7 +896,7 @@ tag @s[scores={convState=18},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ah! Você o encontrou! Muito obrigada. Eu perco coisas o tempo todo.\\n\\n\\n\\n \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ah! Você o encontrou! Muito obrigado. Eu perco coisas o tempo todo.\\n\\n\\n\\n \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -929,7 +929,7 @@ tag @s[scores={convState=19},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você o encontrou! Muito obrigada. \\n\\n\\n\\n \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você o encontrou! Muito obrigado. \\n\\n\\n\\n \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -995,7 +995,7 @@ tag @s[scores={convState=21},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ah! Você o encontrou! Muito obrigada. Eu perco coisas o tempo todo.\\n\\n\\n\\n \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Ah! Você o encontrou! Muito obrigado. Eu perco coisas o tempo todo.\\n\\n\\n\\n \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -1104,7 +1104,7 @@ tag @s[scores={convState=24},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Muito obrigada! Espero que você o encontre. Talvez você possa perguntar por aí e ver se alguém o viu.\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Muito obrigado! Espero que você o encontre. Talvez você possa perguntar por aí e ver se alguém o viu.\"}"}
 # execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

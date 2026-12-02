@@ -1,5 +1,5 @@
 ##############################################
-# The Most Haunted Place in Britain
+# O Lugar Mais Assombrado da Grã-Bretanha
 ##############################################
 scoreboard players set @s questID 54
 scoreboard players operation @s questState = theMostHauntedPlaceInBritain sharedQuests
@@ -89,7 +89,7 @@ execute as @s[scores={questState=3},tag=isTrackedQuest] run scoreboard players s
 execute as @s[tag=inConversation,scores={conv=388,convState=0,questState=3}] run tag @s add use
 scoreboard players remove @s[tag=use] questConvOffset 1
 
-execute as @s[tag=use] as @e[tag=convOption] if score @s con = @p[tag=activePlayer] questConvOffset run data merge entity @s {CustomName:"{\"text\":\"±ˈˈ I've taken care of the noise\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
+execute as @s[tag=use] as @e[tag=convOption] if score @s con = @p[tag=activePlayer] questConvOffset run data merge entity @s {CustomName:"{\"text\":\"±ˈˈ Já cuidei do barulho\"}",Tags:["_____Normal_____","_____click_____","convOption","i"]}
 execute as @s[tag=qtr] as @e[tag=convOption] if score @s con = @p[tag=activePlayer] questConvOffset if score @s con = @p[tag=activePlayer] selectCurrent as @p[tag=activePlayer] run scoreboard players set @s convState 4
 execute as @s[tag=qtr] as @e[tag=convOption] if score @s con = @p[tag=activePlayer] questConvOffset if score @s con = @p[tag=activePlayer] selectCurrent as @p[tag=activePlayer] run scoreboard players set @s questConvOffset 1
 tag @s remove use

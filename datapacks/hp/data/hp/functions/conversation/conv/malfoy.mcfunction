@@ -212,7 +212,7 @@ tag @s[scores={convState=5},tag=triggerOption,tag=!drawOptions] add trg
 ##### Conversation Header ######
 ################################
 #-------------------------------
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Sonserina? Eu mesma sou da Sonserina, toda a minha família sempre foi. Dizem que a Casa tem fama de criar bruxas e bruxos das trevas. Eu digo que a Casa cria bruxas e bruxos excelentes. E acho que faz sentido, já que não temos nascidos-ruins para estragar tudo para o resto de nós. \\n \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Sonserina? Eu mesmo sou da Sonserina, toda a minha família sempre foi. Dizem que a Casa tem fama de criar bruxas e bruxos das trevas. Eu digo que a Casa cria bruxas e bruxos excelentes. E acho que faz sentido, já que não temos sangues-ruins para estragar tudo para o resto de nós. \\n \"}"}
 # Long header:
 execute if entity @s[tag=use] run tag @s add longHeader
 
@@ -355,7 +355,7 @@ tag @s[scores={convState=9},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você não concorda? Bem, suponho que Dumbledore concorde com você. Meu pai sempre dizia que Dumbledore foi a pior coisa que já aconteceu a este lugar. O fundador da Casa Sonserina, Salazar Sonserina, concordava. Ele acreditava que apenas os puro-sangues deveriam ter permissão para frequentar Hogwarts. Foi por isso também que ele acabou deixando a escola.\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você não concorda? Bem, suponho que Dumbledore concorde com você. Meu pai sempre dizia que Dumbledore foi a pior coisa que já aconteceu a este lugar. O fundador da Casa Sonserina, Salazar Slytherin, concordava. Ele acreditava que apenas os puro-sangues deveriam ter permissão para frequentar Hogwarts. Foi por isso também que ele acabou deixando a escola.\"}"}
 
 execute if entity @s[tag=use] run tag @s add longHeader
 
@@ -714,7 +714,7 @@ tag @s[scores={convState=19},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Meu pai me disse que todos os Weasley têm cabelo ruivo, sardas e mais filhos do que podem sustentar. São patéticos. Apesar de serem uma das Sagradas Vinte e Oito, as famílias bruxas de sangue puro mais antigas, são traidores do sangue que se relacionam com trouxas e nascidos-ruins. Não como os Greengrass ou os Carrow. Ou, claro, como a minha família. \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Meu pai me disse que todos os Weasley têm cabelo ruivo, sardas e mais filhos do que podem sustentar. São patéticos. Apesar de serem uma das Sagradas Vinte e Oito, as famílias bruxas de sangue puro mais antigas, são traidores do sangue que se relacionam com trouxas e sangues-ruins. Não como os Greengrass ou os Carrow. Ou, claro, como a minha família. \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -1025,7 +1025,7 @@ tag @s[scores={convState=28},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" You have all the things? Good. It's a shame that the Ministry of Magic isn't more open-minded about these things. \\n\\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Você conseguiu tudo? Ótimo. É uma pena que o Ministério da Magia não seja mais aberto em relação a essas coisas. \\n\\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

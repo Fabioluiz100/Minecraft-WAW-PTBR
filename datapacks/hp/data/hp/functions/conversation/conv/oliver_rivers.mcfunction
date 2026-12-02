@@ -27,7 +27,7 @@ tag @s[scores={convState=0},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Oh, não...! Não acredito! Meu papagaio de estimação foi agarrado por uma aranha enorme e arrastado para a Floresta Proibida! Acho que era uma acromântula! Eu contaria para um professor, mas papagaios não são permitidos em Hogwarts, então estou preocupada com o que eles diriam... \\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Oh, não...! Não acredito! Meu papagaio de estimação foi agarrado por uma aranha enorme e arrastado para a Floresta Proibida! Acho que era uma acromântula! Eu contaria para um professor, mas papagaios não são permitidos em Hogwarts, então estou preocupado com o que eles diriam... \\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -176,7 +176,7 @@ tag @s[scores={convState=4},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Nossa, você recuperou meu papagaio! Espero que você não tenha se machucado lá dentro. Muito obrigada! Aqui, fique com isso.\\n\\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Nossa, você recuperou meu papagaio! Espero que você não tenha se machucado lá dentro. Muito obrigado! Aqui, fique com isso.\\n\\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

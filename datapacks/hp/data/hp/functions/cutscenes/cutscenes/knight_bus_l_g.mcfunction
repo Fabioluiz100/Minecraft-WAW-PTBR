@@ -15,7 +15,7 @@ execute as @s[scores={cutSceneTimer=21..95}] run tp @s 2860.32 66.34 732.19 -47.
 execute as @s[scores={cutSceneTimer=75}] run function hp:cutscenes/fade_in
 
 execute as @s[scores={cutSceneTimer=85}] run title @s times 15 35 15
-execute as @s[scores={cutSceneTimer=85}] run title @s subtitle ["",{"text":"Godric's Hollow","bold":true,"color":"gold"}]
+execute as @s[scores={cutSceneTimer=85}] run title @s subtitle ["",{"text":"Vale de Godric","bold":true,"color":"gold"}]
 execute as @s[scores={cutSceneTimer=85}] run title @s title {"text":"Traveling to","color":"gray"}
 execute as @s[scores={cutSceneTimer=96..250}] run tp @s 6832.40 47.97 3106.60 236.26 34.40
 

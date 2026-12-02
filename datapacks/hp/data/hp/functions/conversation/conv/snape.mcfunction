@@ -507,7 +507,7 @@ tag @s[scores={convState=13},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" A Sonserina foi fundada por Salazar Sonserina. Agora eu sou o chefe da casa. Os sonserinos são caracterizados por ambição e astúcia. É claro que Salazar Sonserina também valorizava e favorecia muito os alunos de sangue puro, e embora alunos de qualquer linhagem possam agora ser colocados na Sonserina, um nascido trouxa na Sonserina é uma ocorrência rara. \"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" A Sonserina foi fundada por Salazar Slytherin. Agora eu sou o chefe da casa. Os sonserinos são caracterizados por ambição e astúcia. É claro que Salazar Slytherin também valorizava e favorecia muito os alunos de sangue puro, e embora alunos de qualquer linhagem possam agora ser colocados na Sonserina, um nascido trouxa na Sonserina é uma ocorrência rara. \"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

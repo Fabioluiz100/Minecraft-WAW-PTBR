@@ -59,7 +59,7 @@ tag @s[scores={convState=1},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" The Weasley twins? Dobby knows them. They are friends of Harry Potter! Any friend of Harry Potter is a friend of Dobby. Take as much food as you need.\\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Os gêmeos Weasley? Dobby os conhece. Eles são amigos de Harry Potter! Qualquer amigo de Harry Potter é amigo de Dobby. Pegue toda a comida de que precisar.\\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

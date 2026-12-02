@@ -67,7 +67,7 @@ tag @s[scores={convState=1},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" De fato. Aos onze anos passei a fazer parte de uma das primeiras gerações a frequentar a escola. Naquela época, é claro, ainda era administrado pelos quatro fundadores originais, e eu fui selecionado para a Casa Sonserina e educado pelo próprio Salazar Sonserina. \\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" De fato. Aos onze anos passei a fazer parte de uma das primeiras gerações a frequentar a escola. Naquela época, é claro, ainda era administrado pelos quatro fundadores originais, e eu fui selecionado para a Casa Sonserina e educado pelo próprio Salazar Slytherin. \\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

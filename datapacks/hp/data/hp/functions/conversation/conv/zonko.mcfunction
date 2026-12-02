@@ -165,7 +165,7 @@ tag @s[scores={convState=4},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Sim, eu faço isso. E sou grato a qualquer jovem brincalhão leal à loja de artigos de brincadeira Zonko's. \\n\\n\\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Sim, eu faço isso. E sou grato a qualquer jovem brincalhão leal à loja de artigos de brincadeira do Zonko. \\n\\n\\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
@@ -197,7 +197,7 @@ tag @s[scores={convState=5},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" É difícil lidar com os gêmeos Weasley por perto. Não só perdi os negócios dos meus clientes mais fiéis, como agora tenho que competir com eles e com a loja deles, "Geminos de Mago Weasley", no Beco Diagonal! \\n\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" É difícil lidar com os gêmeos Weasley por perto. Não só perdi os negócios dos meus clientes mais fiéis, como agora tenho que competir com eles e com a loja deles, "Gemialidades Weasley", no Beco Diagonal! \\n\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################

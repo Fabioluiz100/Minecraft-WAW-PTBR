@@ -473,7 +473,7 @@ tag @s[scores={convState=11},tag=triggerOption,tag=!drawOptions] add trg
 ################################
 ##### Conversation Header ######
 ################################
-execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Godrico Gryffindor era um bruxo inglês. Ele era grande amigo de Salazar Slytherin, mas se opôs a ele quando mais tarde pensou que eles não deveriam aceitar estudantes nascidos trouxas em Hogwarts. Em sua homenagem, o local de nascimento da Grifinória ficou conhecido como Godric's Hollow.\\n\"}"}
+execute if entity @s[tag=use] as 0-0-6-0-9 run data merge entity @s {CustomName:"{\"text\":\" Godrico Gryffindor era um bruxo inglês. Ele era grande amigo de Salazar Slytherin, mas se opôs a ele quando mais tarde pensou que eles não deveriam aceitar estudantes nascidos trouxas em Hogwarts. Em sua homenagem, o local de nascimento da Grifinória ficou conhecido como Vale de Godric.\\n\"}"}
 execute if entity @s[tag=use] run tag @s add longHeader
 
 ################################
